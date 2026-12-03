@@ -1,0 +1,1311 @@
+Driver,DriverNumber,Team,LapNumber,LapTime_s,Compound,TyreLife,Stint,FreshTyre,PitInTime_s,PitOutTime_s,TrackStatus,IsAccurate,Deleted,FastF1Generated
+ALB,23,Williams,1,93.92,MEDIUM,1,1,True,,3427.09,1,False,False,False
+ALB,23,Williams,2,82.217,MEDIUM,2,1,True,,,1,True,False,False
+ALB,23,Williams,3,82.171,MEDIUM,3,1,True,,,1,True,False,False
+ALB,23,Williams,4,82.278,MEDIUM,4,1,True,,,1,True,False,False
+ALB,23,Williams,5,82.775,MEDIUM,5,1,True,,,1,True,False,False
+ALB,23,Williams,6,82.498,MEDIUM,6,1,True,,,1,True,False,False
+ALB,23,Williams,7,83.531,MEDIUM,7,1,True,,,1,True,False,False
+ALB,23,Williams,8,83.225,MEDIUM,8,1,True,,,1,True,False,False
+ALB,23,Williams,9,82.838,MEDIUM,9,1,True,,,1,True,False,False
+ALB,23,Williams,10,82.787,MEDIUM,10,1,True,,,1,True,False,False
+ALB,23,Williams,11,82.421,MEDIUM,11,1,True,,,1,True,False,False
+ALB,23,Williams,12,82.119,MEDIUM,12,1,True,,,1,True,False,False
+ALB,23,Williams,13,82.263,MEDIUM,13,1,True,,,1,True,False,False
+ALB,23,Williams,14,82.246,MEDIUM,14,1,True,,,1,True,False,False
+ALB,23,Williams,15,82.595,MEDIUM,15,1,True,,,1,True,False,False
+ALB,23,Williams,16,83.579,MEDIUM,16,1,True,,,1,True,False,False
+ALB,23,Williams,17,83.526,MEDIUM,17,1,True,,,1,True,False,False
+ALB,23,Williams,18,86.838,MEDIUM,18,1,True,4918.483,,1,False,False,False
+ALB,23,Williams,19,100.225,SOFT,1,2,True,,4941.666,1,False,False,False
+ALB,23,Williams,20,80.005,SOFT,2,2,True,,,1,True,False,False
+ALB,23,Williams,21,80.288,SOFT,3,2,True,,,1,True,False,False
+ALB,23,Williams,22,80.494,SOFT,4,2,True,,,1,True,False,False
+ALB,23,Williams,23,81.052,SOFT,5,2,True,,,1,True,False,False
+ALB,23,Williams,24,81.181,SOFT,6,2,True,,,1,True,False,False
+ALB,23,Williams,25,80.945,SOFT,7,2,True,,,1,True,False,False
+ALB,23,Williams,26,81.477,SOFT,8,2,True,,,1,True,False,False
+ALB,23,Williams,27,81.645,SOFT,9,2,True,,,1,True,False,False
+ALB,23,Williams,28,81.416,SOFT,10,2,True,,,1,True,False,False
+ALB,23,Williams,29,81.102,SOFT,11,2,True,,,1,True,False,False
+ALB,23,Williams,30,81.419,SOFT,12,2,True,,,1,True,False,False
+ALB,23,Williams,31,81.252,SOFT,13,2,True,,,1,True,False,False
+ALB,23,Williams,32,81.17,SOFT,14,2,True,,,1,True,False,False
+ALB,23,Williams,33,80.993,SOFT,15,2,True,,,1,True,False,False
+ALB,23,Williams,34,81.283,SOFT,16,2,True,,,1,True,False,False
+ALB,23,Williams,35,81.636,SOFT,17,2,True,,,1,True,False,False
+ALB,23,Williams,36,81.479,SOFT,18,2,True,,,1,True,False,False
+ALB,23,Williams,37,81.577,SOFT,19,2,True,,,1,True,False,False
+ALB,23,Williams,38,81.737,SOFT,20,2,True,,,1,True,False,False
+ALB,23,Williams,39,82.269,SOFT,21,2,True,,,1,True,False,False
+ALB,23,Williams,40,81.587,SOFT,22,2,True,,,1,True,False,False
+ALB,23,Williams,41,82.155,SOFT,23,2,True,,,1,True,False,False
+ALB,23,Williams,42,84.25,SOFT,24,2,True,,,1,True,True,False
+ALB,23,Williams,43,85.925,SOFT,25,2,True,6977.09,,1,False,False,False
+ALB,23,Williams,44,97.415,SOFT,1,3,True,,6998.873,1,False,False,False
+ALB,23,Williams,45,79.132,SOFT,2,3,True,,,1,True,False,False
+ALB,23,Williams,46,83.125,SOFT,3,3,True,,,1,True,False,False
+ALB,23,Williams,47,79.852,SOFT,4,3,True,,,1,True,False,False
+ALB,23,Williams,48,82.037,SOFT,5,3,True,,,1,True,False,False
+ALB,23,Williams,49,79.881,SOFT,6,3,True,,,1,True,False,False
+ALB,23,Williams,50,80.077,SOFT,7,3,True,,,1,True,False,False
+ALB,23,Williams,51,81.43,SOFT,8,3,True,,,1,True,False,False
+ALB,23,Williams,52,80.131,SOFT,9,3,True,,,1,True,False,False
+ALB,23,Williams,53,80.22,SOFT,10,3,True,,,1,True,False,False
+ALB,23,Williams,54,80.3,SOFT,11,3,True,,,1,True,False,False
+ALB,23,Williams,55,80.197,SOFT,12,3,True,,,1,True,False,False
+ALB,23,Williams,56,81.742,SOFT,13,3,True,,,1,True,False,False
+ALB,23,Williams,57,80.119,SOFT,14,3,True,,,1,True,False,False
+ALB,23,Williams,58,89.605,SOFT,15,3,True,,,1,True,True,False
+ALB,23,Williams,59,80.097,SOFT,16,3,True,,,1,True,False,False
+ALB,23,Williams,60,79.876,SOFT,17,3,True,,,1,True,False,False
+ALB,23,Williams,61,80.002,SOFT,18,3,True,,,1,True,False,False
+ALB,23,Williams,62,79.993,SOFT,19,3,True,,,1,True,False,False
+ALB,23,Williams,63,80.211,SOFT,20,3,True,,,1,True,False,False
+ALB,23,Williams,64,80.235,SOFT,21,3,True,,,1,True,False,False
+ALB,23,Williams,65,80.31,SOFT,22,3,True,,,1,True,False,False
+ALO,14,Aston Martin,1,89.19,SOFT,1,1,True,,,1,False,False,False
+ALO,14,Aston Martin,2,82.501,SOFT,2,1,True,,,1,True,False,False
+ALO,14,Aston Martin,3,81.912,SOFT,3,1,True,,,1,True,False,False
+ALO,14,Aston Martin,4,81.955,SOFT,4,1,True,,,1,True,False,False
+ALO,14,Aston Martin,5,82.593,SOFT,5,1,True,,,1,True,False,False
+ALO,14,Aston Martin,6,83.536,SOFT,6,1,True,,,1,True,False,False
+ALO,14,Aston Martin,7,83.456,SOFT,7,1,True,,,1,True,False,False
+ALO,14,Aston Martin,8,82.542,SOFT,8,1,True,,,1,True,False,False
+ALO,14,Aston Martin,9,82.353,SOFT,9,1,True,,,1,True,False,False
+ALO,14,Aston Martin,10,82.426,SOFT,10,1,True,,,1,True,True,False
+ALO,14,Aston Martin,11,81.955,SOFT,11,1,True,,,1,True,False,False
+ALO,14,Aston Martin,12,81.05,SOFT,12,1,True,,,1,True,False,False
+ALO,14,Aston Martin,13,81.589,SOFT,13,1,True,,,1,True,False,False
+ALO,14,Aston Martin,14,81.855,SOFT,14,1,True,,,1,True,False,False
+ALO,14,Aston Martin,15,81.84,SOFT,15,1,True,,,1,True,False,False
+ALO,14,Aston Martin,16,82.546,SOFT,16,1,True,,,1,True,False,False
+ALO,14,Aston Martin,17,83.26,SOFT,17,1,True,,,1,True,False,False
+ALO,14,Aston Martin,18,82.186,SOFT,18,1,True,,,1,True,False,False
+ALO,14,Aston Martin,19,85.298,SOFT,19,1,True,4988.727,,1,False,False,False
+ALO,14,Aston Martin,20,98.729,MEDIUM,2,2,False,,5010.618,1,False,False,False
+ALO,14,Aston Martin,21,80.488,MEDIUM,3,2,False,,,1,True,False,False
+ALO,14,Aston Martin,22,80.345,MEDIUM,4,2,False,,,1,True,False,False
+ALO,14,Aston Martin,23,80.773,MEDIUM,5,2,False,,,1,True,False,False
+ALO,14,Aston Martin,24,81.14,MEDIUM,6,2,False,,,1,True,False,False
+ALO,14,Aston Martin,25,81.199,MEDIUM,7,2,False,,,1,True,False,False
+ALO,14,Aston Martin,26,81.291,MEDIUM,8,2,False,,,1,True,False,False
+ALO,14,Aston Martin,27,81.391,MEDIUM,9,2,False,,,1,True,False,False
+ALO,14,Aston Martin,28,81.411,MEDIUM,10,2,False,,,1,True,False,False
+ALO,14,Aston Martin,29,81.457,MEDIUM,11,2,False,,,1,True,False,False
+ALO,14,Aston Martin,30,81.426,MEDIUM,12,2,False,,,1,True,False,False
+ALO,14,Aston Martin,31,81.276,MEDIUM,13,2,False,,,1,True,False,False
+ALO,14,Aston Martin,32,80.904,MEDIUM,14,2,False,,,1,True,False,False
+ALO,14,Aston Martin,33,81.093,MEDIUM,15,2,False,,,1,True,False,False
+ALO,14,Aston Martin,34,81.916,MEDIUM,16,2,False,,,1,True,False,False
+ALO,14,Aston Martin,35,81.192,MEDIUM,17,2,False,,,1,True,False,False
+ALO,14,Aston Martin,36,81.028,MEDIUM,18,2,False,,,1,True,False,False
+ALO,14,Aston Martin,37,80.993,MEDIUM,19,2,False,,,1,True,False,False
+ALO,14,Aston Martin,38,80.536,MEDIUM,20,2,False,,,1,True,False,False
+ALO,14,Aston Martin,39,82.382,MEDIUM,21,2,False,,,1,True,False,False
+ALO,14,Aston Martin,40,81.113,MEDIUM,22,2,False,,,1,True,False,False
+ALO,14,Aston Martin,41,81.139,MEDIUM,23,2,False,,,1,True,False,False
+ALO,14,Aston Martin,42,80.537,MEDIUM,24,2,False,,,1,True,False,False
+ALO,14,Aston Martin,43,80.435,MEDIUM,25,2,False,,,1,True,False,False
+ALO,14,Aston Martin,44,80.539,MEDIUM,26,2,False,,,1,True,False,False
+ALO,14,Aston Martin,45,84.032,MEDIUM,27,2,False,7117.626,,1,False,False,False
+ALO,14,Aston Martin,46,98.308,HARD,2,3,False,,7140.092,1,False,False,False
+ALO,14,Aston Martin,47,78.972,HARD,3,3,False,,,1,True,False,False
+ALO,14,Aston Martin,48,78.727,HARD,4,3,False,,,1,True,False,False
+ALO,14,Aston Martin,49,78.719,HARD,5,3,False,,,1,True,False,False
+ALO,14,Aston Martin,50,78.334,HARD,6,3,False,,,1,True,False,False
+ALO,14,Aston Martin,51,78.902,HARD,7,3,False,,,1,True,False,False
+ALO,14,Aston Martin,52,79.666,HARD,8,3,False,,,1,True,False,False
+ALO,14,Aston Martin,53,78.712,HARD,9,3,False,,,1,True,False,False
+ALO,14,Aston Martin,54,79.415,HARD,10,3,False,,,1,True,False,False
+ALO,14,Aston Martin,55,79.28,HARD,11,3,False,,,1,True,False,False
+ALO,14,Aston Martin,56,79.025,HARD,12,3,False,,,1,True,False,False
+ALO,14,Aston Martin,57,81.003,HARD,13,3,False,,,1,True,False,False
+ALO,14,Aston Martin,58,79.355,HARD,14,3,False,,,1,True,False,False
+ALO,14,Aston Martin,59,79.876,HARD,15,3,False,,,1,True,False,False
+ALO,14,Aston Martin,60,80.583,HARD,16,3,False,,,1,True,False,False
+ALO,14,Aston Martin,61,79.652,HARD,17,3,False,,,1,True,False,False
+ALO,14,Aston Martin,62,79.617,HARD,18,3,False,,,1,True,False,False
+ALO,14,Aston Martin,63,79.64,HARD,19,3,False,,,1,True,False,False
+ALO,14,Aston Martin,64,79.387,HARD,20,3,False,,,1,True,False,False
+ALO,14,Aston Martin,65,79.743,HARD,21,3,False,,,1,True,False,False
+BOT,77,Kick Sauber,1,90.001,SOFT,1,1,True,,,1,False,False,False
+BOT,77,Kick Sauber,2,82.715,SOFT,2,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,3,82.113,SOFT,3,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,4,82.291,SOFT,4,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,5,82.662,SOFT,5,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,6,82.336,SOFT,6,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,7,82.3,SOFT,7,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,8,82.503,SOFT,8,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,9,82.292,SOFT,9,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,10,82.314,SOFT,10,1,True,,,1,True,False,False
+BOT,77,Kick Sauber,11,85.342,SOFT,11,1,True,4331.535,,1,False,False,False
+BOT,77,Kick Sauber,12,99.211,SOFT,4,2,False,,4354.282,1,False,False,False
+BOT,77,Kick Sauber,13,79.608,SOFT,5,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,14,80.017,SOFT,6,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,15,81.085,SOFT,7,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,16,81.257,SOFT,8,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,17,81.587,SOFT,9,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,18,81.601,SOFT,10,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,19,81.23,SOFT,11,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,20,81.612,SOFT,12,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,21,81.686,SOFT,13,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,22,81.931,SOFT,14,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,23,82.239,SOFT,15,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,24,81.782,SOFT,16,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,25,83.041,SOFT,17,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,26,83.001,SOFT,18,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,27,83.428,SOFT,19,2,False,,,1,True,False,False
+BOT,77,Kick Sauber,28,85.577,SOFT,20,2,False,5741.364,,1,False,False,False
+BOT,77,Kick Sauber,29,99.622,HARD,1,3,True,,5764.446,1,False,False,False
+BOT,77,Kick Sauber,30,80.195,HARD,2,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,31,80.47,HARD,3,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,32,81.613,HARD,4,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,33,80.565,HARD,5,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,34,80.744,HARD,6,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,35,80.666,HARD,7,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,36,80.604,HARD,8,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,37,80.815,HARD,9,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,38,80.773,HARD,10,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,39,82.774,HARD,11,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,40,81.055,HARD,12,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,41,84.249,HARD,13,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,42,80.477,HARD,14,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,43,82.645,HARD,15,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,44,81.338,HARD,16,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,45,80.81,HARD,17,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,46,80.891,HARD,18,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,47,81.055,HARD,19,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,48,82.101,HARD,20,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,49,80.644,HARD,21,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,50,81.587,HARD,22,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,51,82.406,HARD,23,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,52,82.596,HARD,24,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,53,83.642,HARD,25,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,54,80.795,HARD,26,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,55,80.81,HARD,27,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,56,80.369,HARD,28,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,57,79.936,HARD,29,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,58,81.902,HARD,30,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,59,80.39,HARD,31,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,60,82.699,HARD,32,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,61,81.16,HARD,33,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,62,80.876,HARD,34,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,63,80.747,HARD,35,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,64,81.325,HARD,36,3,True,,,1,True,False,False
+BOT,77,Kick Sauber,65,81.432,HARD,37,3,True,,,1,True,False,False
+GAS,10,Alpine,1,86.584,SOFT,4,1,False,,,1,False,False,False
+GAS,10,Alpine,2,81.157,SOFT,5,1,False,,,1,True,False,False
+GAS,10,Alpine,3,80.806,SOFT,6,1,False,,,1,True,False,False
+GAS,10,Alpine,4,80.679,SOFT,7,1,False,,,1,True,False,False
+GAS,10,Alpine,5,80.78,SOFT,8,1,False,,,1,True,False,False
+GAS,10,Alpine,6,81.303,SOFT,9,1,False,,,1,True,False,False
+GAS,10,Alpine,7,81.625,SOFT,10,1,False,,,1,True,False,False
+GAS,10,Alpine,8,81.748,SOFT,11,1,False,,,1,True,False,False
+GAS,10,Alpine,9,81.681,SOFT,12,1,False,,,1,True,False,False
+GAS,10,Alpine,10,81.711,SOFT,13,1,False,,,1,True,False,False
+GAS,10,Alpine,11,81.339,SOFT,14,1,False,,,1,True,False,False
+GAS,10,Alpine,12,81.638,SOFT,15,1,False,,,1,True,False,False
+GAS,10,Alpine,13,81.678,SOFT,16,1,False,,,1,True,False,False
+GAS,10,Alpine,14,85.491,SOFT,17,1,False,4562.853,,1,False,False,False
+GAS,10,Alpine,15,102.656,MEDIUM,1,2,True,,4588.953,1,False,False,False
+GAS,10,Alpine,16,79.989,MEDIUM,2,2,True,,,1,True,False,False
+GAS,10,Alpine,17,80.203,MEDIUM,3,2,True,,,1,True,False,False
+GAS,10,Alpine,18,80.396,MEDIUM,4,2,True,,,1,True,False,False
+GAS,10,Alpine,19,80.432,MEDIUM,5,2,True,,,1,True,False,False
+GAS,10,Alpine,20,80.163,MEDIUM,6,2,True,,,1,True,False,False
+GAS,10,Alpine,21,80.678,MEDIUM,7,2,True,,,1,True,False,False
+GAS,10,Alpine,22,80.544,MEDIUM,8,2,True,,,1,True,False,False
+GAS,10,Alpine,23,80.419,MEDIUM,9,2,True,,,1,True,False,False
+GAS,10,Alpine,24,80.496,MEDIUM,10,2,True,,,1,True,False,False
+GAS,10,Alpine,25,80.637,MEDIUM,11,2,True,,,1,True,False,False
+GAS,10,Alpine,26,80.468,MEDIUM,12,2,True,,,1,True,False,False
+GAS,10,Alpine,27,81.618,MEDIUM,13,2,True,,,1,True,False,False
+GAS,10,Alpine,28,81.281,MEDIUM,14,2,True,,,1,True,False,False
+GAS,10,Alpine,29,80.92,MEDIUM,15,2,True,,,1,True,False,False
+GAS,10,Alpine,30,80.909,MEDIUM,16,2,True,,,1,True,False,False
+GAS,10,Alpine,31,80.944,MEDIUM,17,2,True,,,1,True,False,False
+GAS,10,Alpine,32,80.991,MEDIUM,18,2,True,,,1,True,False,False
+GAS,10,Alpine,33,80.939,MEDIUM,19,2,True,,,1,True,False,False
+GAS,10,Alpine,34,82.534,MEDIUM,20,2,True,,,1,True,False,False
+GAS,10,Alpine,35,81.527,MEDIUM,21,2,True,,,1,True,False,False
+GAS,10,Alpine,36,81.01,MEDIUM,22,2,True,,,1,True,False,False
+GAS,10,Alpine,37,81.282,MEDIUM,23,2,True,,,1,True,False,False
+GAS,10,Alpine,38,85.413,MEDIUM,24,2,True,6529.378,,1,False,False,False
+GAS,10,Alpine,39,97.749,HARD,1,3,True,,6550.993,1,False,False,False
+GAS,10,Alpine,40,79.539,HARD,2,3,True,,,1,True,False,False
+GAS,10,Alpine,41,80.018,HARD,3,3,True,,,1,True,False,False
+GAS,10,Alpine,42,79.64,HARD,4,3,True,,,1,True,False,False
+GAS,10,Alpine,43,79.825,HARD,5,3,True,,,1,True,False,False
+GAS,10,Alpine,44,79.618,HARD,6,3,True,,,1,True,False,False
+GAS,10,Alpine,45,79.516,HARD,7,3,True,,,1,True,False,False
+GAS,10,Alpine,46,79.441,HARD,8,3,True,,,1,True,False,False
+GAS,10,Alpine,47,79.528,HARD,9,3,True,,,1,True,False,False
+GAS,10,Alpine,48,79.52,HARD,10,3,True,,,1,True,False,False
+GAS,10,Alpine,49,79.35,HARD,11,3,True,,,1,True,False,False
+GAS,10,Alpine,50,79.61,HARD,12,3,True,,,1,True,False,False
+GAS,10,Alpine,51,79.045,HARD,13,3,True,,,1,True,False,False
+GAS,10,Alpine,52,79.079,HARD,14,3,True,,,1,True,False,False
+GAS,10,Alpine,53,79.174,HARD,15,3,True,,,1,True,False,False
+GAS,10,Alpine,54,79.049,HARD,16,3,True,,,1,True,False,False
+GAS,10,Alpine,55,79.466,HARD,17,3,True,,,1,True,False,False
+GAS,10,Alpine,56,79.62,HARD,18,3,True,,,1,True,False,False
+GAS,10,Alpine,57,79.134,HARD,19,3,True,,,1,True,False,False
+GAS,10,Alpine,58,79.247,HARD,20,3,True,,,1,True,False,False
+GAS,10,Alpine,59,79.584,HARD,21,3,True,,,1,True,False,False
+GAS,10,Alpine,60,79.576,HARD,22,3,True,,,1,True,False,False
+GAS,10,Alpine,61,79.662,HARD,23,3,True,,,1,True,False,False
+GAS,10,Alpine,62,79.81,HARD,24,3,True,,,1,True,False,False
+GAS,10,Alpine,63,79.867,HARD,25,3,True,,,1,True,False,False
+GAS,10,Alpine,64,80.054,HARD,26,3,True,,,1,True,False,False
+GAS,10,Alpine,65,79.808,HARD,27,3,True,,,1,True,False,False
+GAS,10,Alpine,66,82.054,HARD,28,3,True,,,1,True,False,False
+HAM,44,Mercedes,1,84.441,SOFT,4,1,False,,,1,False,False,False
+HAM,44,Mercedes,2,80.594,SOFT,5,1,False,,,1,True,False,False
+HAM,44,Mercedes,3,80.421,SOFT,6,1,False,,,1,True,False,False
+HAM,44,Mercedes,4,80.496,SOFT,7,1,False,,,1,True,False,False
+HAM,44,Mercedes,5,81.05,SOFT,8,1,False,,,1,True,False,False
+HAM,44,Mercedes,6,81.2,SOFT,9,1,False,,,1,True,False,False
+HAM,44,Mercedes,7,81.223,SOFT,10,1,False,,,1,True,False,False
+HAM,44,Mercedes,8,81.538,SOFT,11,1,False,,,1,True,False,False
+HAM,44,Mercedes,9,81.207,SOFT,12,1,False,,,1,True,False,False
+HAM,44,Mercedes,10,81.38,SOFT,13,1,False,,,1,True,False,False
+HAM,44,Mercedes,11,81.192,SOFT,14,1,False,,,1,True,False,False
+HAM,44,Mercedes,12,81.505,SOFT,15,1,False,,,1,True,False,False
+HAM,44,Mercedes,13,81.45,SOFT,16,1,False,,,1,True,False,False
+HAM,44,Mercedes,14,81.601,SOFT,17,1,False,,,1,True,False,False
+HAM,44,Mercedes,15,81.977,SOFT,18,1,False,,,1,True,False,False
+HAM,44,Mercedes,16,84.966,SOFT,19,1,False,4720.85,,1,False,False,False
+HAM,44,Mercedes,17,98.332,MEDIUM,1,2,True,,4742.82,1,False,False,False
+HAM,44,Mercedes,18,80.038,MEDIUM,2,2,True,,,1,True,False,False
+HAM,44,Mercedes,19,79.307,MEDIUM,3,2,True,,,1,True,False,False
+HAM,44,Mercedes,20,79.703,MEDIUM,4,2,True,,,1,True,False,False
+HAM,44,Mercedes,21,79.915,MEDIUM,5,2,True,,,1,True,True,False
+HAM,44,Mercedes,22,80.008,MEDIUM,6,2,True,,,1,True,False,False
+HAM,44,Mercedes,23,79.788,MEDIUM,7,2,True,,,1,True,False,False
+HAM,44,Mercedes,24,80.059,MEDIUM,8,2,True,,,1,True,False,False
+HAM,44,Mercedes,25,79.972,MEDIUM,9,2,True,,,1,True,False,False
+HAM,44,Mercedes,26,79.915,MEDIUM,10,2,True,,,1,True,True,False
+HAM,44,Mercedes,27,80.59,MEDIUM,11,2,True,,,1,True,False,False
+HAM,44,Mercedes,28,80.236,MEDIUM,12,2,True,,,1,True,True,False
+HAM,44,Mercedes,29,79.757,MEDIUM,13,2,True,,,1,True,False,False
+HAM,44,Mercedes,30,79.896,MEDIUM,14,2,True,,,1,True,False,False
+HAM,44,Mercedes,31,80.327,MEDIUM,15,2,True,,,1,True,False,False
+HAM,44,Mercedes,32,81.357,MEDIUM,16,2,True,,,1,True,False,False
+HAM,44,Mercedes,33,80.258,MEDIUM,17,2,True,,,1,True,False,False
+HAM,44,Mercedes,34,79.986,MEDIUM,18,2,True,,,1,True,False,False
+HAM,44,Mercedes,35,80.651,MEDIUM,19,2,True,,,1,True,False,False
+HAM,44,Mercedes,36,80.606,MEDIUM,20,2,True,,,1,True,False,False
+HAM,44,Mercedes,37,79.404,MEDIUM,21,2,True,,,1,True,False,False
+HAM,44,Mercedes,38,79.658,MEDIUM,22,2,True,,,1,True,False,False
+HAM,44,Mercedes,39,80.037,MEDIUM,23,2,True,,,1,True,False,False
+HAM,44,Mercedes,40,80.032,MEDIUM,24,2,True,,,1,True,False,False
+HAM,44,Mercedes,41,79.6,MEDIUM,25,2,True,,,1,True,False,False
+HAM,44,Mercedes,42,80.224,MEDIUM,26,2,True,,,1,True,False,False
+HAM,44,Mercedes,43,84.149,MEDIUM,27,2,True,6904.969,,1,False,False,False
+HAM,44,Mercedes,44,96.194,SOFT,4,3,False,,6926.245,1,False,False,False
+HAM,44,Mercedes,45,78.759,SOFT,5,3,False,,,1,True,False,False
+HAM,44,Mercedes,46,77.809,SOFT,6,3,False,,,1,True,False,False
+HAM,44,Mercedes,47,78.212,SOFT,7,3,False,,,1,True,False,False
+HAM,44,Mercedes,48,78.84,SOFT,8,3,False,,,1,True,False,False
+HAM,44,Mercedes,49,78.976,SOFT,9,3,False,,,1,True,False,False
+HAM,44,Mercedes,50,78.209,SOFT,10,3,False,,,1,True,False,False
+HAM,44,Mercedes,51,78.277,SOFT,11,3,False,,,1,True,False,False
+HAM,44,Mercedes,52,78.417,SOFT,12,3,False,,,1,True,False,False
+HAM,44,Mercedes,53,78.605,SOFT,13,3,False,,,1,True,False,False
+HAM,44,Mercedes,54,78.533,SOFT,14,3,False,,,1,True,False,False
+HAM,44,Mercedes,55,78.788,SOFT,15,3,False,,,1,True,False,False
+HAM,44,Mercedes,56,78.432,SOFT,16,3,False,,,1,True,False,False
+HAM,44,Mercedes,57,78.623,SOFT,17,3,False,,,1,True,False,False
+HAM,44,Mercedes,58,78.688,SOFT,18,3,False,,,1,True,False,False
+HAM,44,Mercedes,59,78.64,SOFT,19,3,False,,,1,True,False,False
+HAM,44,Mercedes,60,78.635,SOFT,20,3,False,,,1,True,False,False
+HAM,44,Mercedes,61,78.839,SOFT,21,3,False,,,1,True,False,False
+HAM,44,Mercedes,62,79.337,SOFT,22,3,False,,,1,True,False,False
+HAM,44,Mercedes,63,78.942,SOFT,23,3,False,,,1,True,False,False
+HAM,44,Mercedes,64,79.166,SOFT,24,3,False,,,1,True,False,False
+HAM,44,Mercedes,65,79.009,SOFT,25,3,False,,,1,True,False,False
+HAM,44,Mercedes,66,80.041,SOFT,26,3,False,,,1,True,False,False
+HUL,27,Haas F1 Team,1,87.97,SOFT,1,1,True,,,1,False,False,False
+HUL,27,Haas F1 Team,2,82.084,SOFT,2,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,3,81.383,SOFT,3,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,4,81.949,SOFT,4,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,5,81.858,SOFT,5,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,6,81.545,SOFT,6,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,7,81.698,SOFT,7,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,8,81.841,SOFT,8,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,9,81.629,SOFT,9,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,10,81.852,SOFT,10,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,11,81.994,SOFT,11,1,True,,,1,True,False,False
+HUL,27,Haas F1 Team,12,87.477,SOFT,12,1,True,4407.959,,1,False,False,False
+HUL,27,Haas F1 Team,13,100.395,MEDIUM,1,2,True,,4430.605,1,False,False,False
+HUL,27,Haas F1 Team,14,80.698,MEDIUM,2,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,15,80.312,MEDIUM,3,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,16,81.125,MEDIUM,4,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,17,81.428,MEDIUM,5,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,18,80.756,MEDIUM,6,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,19,81.174,MEDIUM,7,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,20,81.137,MEDIUM,8,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,21,81.205,MEDIUM,9,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,22,82.174,MEDIUM,10,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,23,81.627,MEDIUM,11,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,24,80.907,MEDIUM,12,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,25,81.053,MEDIUM,13,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,26,80.972,MEDIUM,14,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,27,81.42,MEDIUM,15,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,28,81.09,MEDIUM,16,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,29,80.979,MEDIUM,17,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,30,81.198,MEDIUM,18,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,31,81.314,MEDIUM,19,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,32,81.445,MEDIUM,20,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,33,81.203,MEDIUM,21,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,34,81.627,MEDIUM,22,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,35,81.255,MEDIUM,23,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,36,81.04,MEDIUM,24,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,37,81.02,MEDIUM,25,2,True,,,1,True,False,False
+HUL,27,Haas F1 Team,38,84.542,MEDIUM,26,2,True,6541.084,,1,False,False,False
+HUL,27,Haas F1 Team,39,99.454,HARD,1,3,True,,6563.628,1,False,False,False
+HUL,27,Haas F1 Team,40,80.452,HARD,2,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,41,80.122,HARD,3,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,42,80.356,HARD,4,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,43,79.023,HARD,5,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,44,79.532,HARD,6,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,45,79.415,HARD,7,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,46,79.363,HARD,8,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,47,79.264,HARD,9,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,48,78.916,HARD,10,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,49,78.609,HARD,11,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,50,79.15,HARD,12,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,51,78.943,HARD,13,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,52,79.107,HARD,14,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,53,79.124,HARD,15,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,54,79.451,HARD,16,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,55,79.559,HARD,17,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,56,79.163,HARD,18,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,57,79.704,HARD,19,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,58,79.661,HARD,20,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,59,80.015,HARD,21,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,60,79.572,HARD,22,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,61,79.872,HARD,23,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,62,79.304,HARD,24,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,63,79.66,HARD,25,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,64,79.985,HARD,26,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,65,80.164,HARD,27,3,True,,,1,True,False,False
+HUL,27,Haas F1 Team,66,81.126,HARD,28,3,True,,,1,True,False,False
+LEC,16,Ferrari,1,85.423,SOFT,1,1,True,,,1,False,False,False
+LEC,16,Ferrari,2,80.842,SOFT,2,1,True,,,1,True,False,False
+LEC,16,Ferrari,3,81.287,SOFT,3,1,True,,,1,True,False,False
+LEC,16,Ferrari,4,80.569,SOFT,4,1,True,,,1,True,False,False
+LEC,16,Ferrari,5,80.932,SOFT,5,1,True,,,1,True,False,False
+LEC,16,Ferrari,6,81.227,SOFT,6,1,True,,,1,True,False,False
+LEC,16,Ferrari,7,80.996,SOFT,7,1,True,,,1,True,False,False
+LEC,16,Ferrari,8,81.393,SOFT,8,1,True,,,1,True,False,False
+LEC,16,Ferrari,9,81.33,SOFT,9,1,True,,,1,True,False,False
+LEC,16,Ferrari,10,81.014,SOFT,10,1,True,,,1,True,False,False
+LEC,16,Ferrari,11,81.476,SOFT,11,1,True,,,1,True,False,False
+LEC,16,Ferrari,12,81.561,SOFT,12,1,True,,,1,True,False,False
+LEC,16,Ferrari,13,81.275,SOFT,13,1,True,,,1,True,False,False
+LEC,16,Ferrari,14,81.594,SOFT,14,1,True,,,1,True,False,False
+LEC,16,Ferrari,15,81.703,SOFT,15,1,True,,,1,True,False,False
+LEC,16,Ferrari,16,80.893,SOFT,16,1,True,,,1,True,False,False
+LEC,16,Ferrari,17,81.123,SOFT,17,1,True,,,1,True,False,False
+LEC,16,Ferrari,18,80.915,SOFT,18,1,True,,,1,True,False,False
+LEC,16,Ferrari,19,81.096,SOFT,19,1,True,,,1,True,False,False
+LEC,16,Ferrari,20,81.159,SOFT,20,1,True,,,1,True,False,False
+LEC,16,Ferrari,21,81.497,SOFT,21,1,True,,,1,True,False,False
+LEC,16,Ferrari,22,81.451,SOFT,22,1,True,,,1,True,False,False
+LEC,16,Ferrari,23,81.723,SOFT,23,1,True,,,1,True,False,False
+LEC,16,Ferrari,24,85.337,SOFT,24,1,True,5372.468,,1,False,False,False
+LEC,16,Ferrari,25,98.462,MEDIUM,1,2,True,,5394.744,1,False,False,False
+LEC,16,Ferrari,26,79.381,MEDIUM,2,2,True,,,1,True,False,False
+LEC,16,Ferrari,27,78.811,MEDIUM,3,2,True,,,1,True,False,False
+LEC,16,Ferrari,28,79.324,MEDIUM,4,2,True,,,1,True,False,False
+LEC,16,Ferrari,29,79.482,MEDIUM,5,2,True,,,1,True,False,False
+LEC,16,Ferrari,30,79.675,MEDIUM,6,2,True,,,1,True,False,False
+LEC,16,Ferrari,31,79.791,MEDIUM,7,2,True,,,1,True,False,False
+LEC,16,Ferrari,32,79.509,MEDIUM,8,2,True,,,1,True,False,False
+LEC,16,Ferrari,33,79.535,MEDIUM,9,2,True,,,1,True,False,False
+LEC,16,Ferrari,34,79.61,MEDIUM,10,2,True,,,1,True,False,False
+LEC,16,Ferrari,35,80.177,MEDIUM,11,2,True,,,1,True,False,False
+LEC,16,Ferrari,36,79.907,MEDIUM,12,2,True,,,1,True,False,False
+LEC,16,Ferrari,37,79.553,MEDIUM,13,2,True,,,1,True,False,False
+LEC,16,Ferrari,38,79.64,MEDIUM,14,2,True,,,1,True,False,False
+LEC,16,Ferrari,39,79.459,MEDIUM,15,2,True,,,1,True,False,False
+LEC,16,Ferrari,40,79.665,MEDIUM,16,2,True,,,1,True,False,False
+LEC,16,Ferrari,41,79.662,MEDIUM,17,2,True,,,1,True,False,False
+LEC,16,Ferrari,42,79.781,MEDIUM,18,2,True,,,1,True,False,False
+LEC,16,Ferrari,43,79.981,MEDIUM,19,2,True,,,1,True,False,False
+LEC,16,Ferrari,44,80.064,MEDIUM,20,2,True,,,1,True,False,False
+LEC,16,Ferrari,45,79.901,MEDIUM,21,2,True,,,1,True,False,False
+LEC,16,Ferrari,46,80.001,MEDIUM,22,2,True,,,1,True,False,False
+LEC,16,Ferrari,47,83.761,MEDIUM,23,2,True,7227.622,,1,False,False,False
+LEC,16,Ferrari,48,97.516,SOFT,4,3,False,,7249.211,1,False,False,False
+LEC,16,Ferrari,49,78.09,SOFT,5,3,False,,,1,True,False,False
+LEC,16,Ferrari,50,78.182,SOFT,6,3,False,,,1,True,False,False
+LEC,16,Ferrari,51,78.179,SOFT,7,3,False,,,1,True,False,False
+LEC,16,Ferrari,52,77.897,SOFT,8,3,False,,,1,True,False,False
+LEC,16,Ferrari,53,77.956,SOFT,9,3,False,,,1,True,False,False
+LEC,16,Ferrari,54,78.385,SOFT,10,3,False,,,1,True,False,False
+LEC,16,Ferrari,55,78.551,SOFT,11,3,False,,,1,True,False,False
+LEC,16,Ferrari,56,78.53,SOFT,12,3,False,,,1,True,False,False
+LEC,16,Ferrari,57,78.11,SOFT,13,3,False,,,1,True,False,False
+LEC,16,Ferrari,58,78.213,SOFT,14,3,False,,,1,True,False,False
+LEC,16,Ferrari,59,78.185,SOFT,15,3,False,,,1,True,False,False
+LEC,16,Ferrari,60,78.447,SOFT,16,3,False,,,1,True,False,False
+LEC,16,Ferrari,61,78.735,SOFT,17,3,False,,,1,True,False,False
+LEC,16,Ferrari,62,78.533,SOFT,18,3,False,,,1,True,False,False
+LEC,16,Ferrari,63,78.965,SOFT,19,3,False,,,1,True,False,False
+LEC,16,Ferrari,64,79.03,SOFT,20,3,False,,,1,True,False,False
+LEC,16,Ferrari,65,79.074,SOFT,21,3,False,,,1,True,False,False
+LEC,16,Ferrari,66,79.41,SOFT,22,3,False,,,1,True,False,False
+MAG,20,Haas F1 Team,1,90.633,SOFT,1,1,True,,,1,False,False,False
+MAG,20,Haas F1 Team,2,83.073,SOFT,2,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,3,82.102,SOFT,3,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,4,82.38,SOFT,4,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,5,83.042,SOFT,5,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,6,82.446,SOFT,6,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,7,82.471,SOFT,7,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,8,82.22,SOFT,8,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,9,82.195,SOFT,9,1,True,,,1,True,False,False
+MAG,20,Haas F1 Team,10,86.084,SOFT,10,1,True,4251.292,,1,False,False,False
+MAG,20,Haas F1 Team,11,100.571,MEDIUM,1,2,True,,4274.678,1,False,False,False
+MAG,20,Haas F1 Team,12,81.47,MEDIUM,2,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,13,80.964,MEDIUM,3,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,14,81.224,MEDIUM,4,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,15,81.439,MEDIUM,5,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,16,81.51,MEDIUM,6,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,17,81.34,MEDIUM,7,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,18,81.287,MEDIUM,8,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,19,80.95,MEDIUM,9,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,20,82.488,MEDIUM,10,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,21,81.786,MEDIUM,11,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,22,81.595,MEDIUM,12,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,23,82.566,MEDIUM,13,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,24,82.057,MEDIUM,14,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,25,81.716,MEDIUM,15,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,26,81.817,MEDIUM,16,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,27,82.342,MEDIUM,17,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,28,81.945,MEDIUM,18,2,True,,,1,True,False,False
+MAG,20,Haas F1 Team,29,85.381,MEDIUM,19,2,True,5825.979,,1,False,False,False
+MAG,20,Haas F1 Team,30,107.447,HARD,1,3,True,,5854.733,1,False,False,False
+MAG,20,Haas F1 Team,31,80.045,HARD,2,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,32,79.927,HARD,3,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,33,79.805,HARD,4,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,34,80.206,HARD,5,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,35,80.298,HARD,6,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,36,80.48,HARD,7,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,37,80.488,HARD,8,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,38,80.327,HARD,9,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,39,80.62,HARD,10,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,40,81.685,HARD,11,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,41,80.948,HARD,12,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,42,80.912,HARD,13,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,43,81.033,HARD,14,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,44,81.124,HARD,15,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,45,80.884,HARD,16,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,46,81.131,HARD,17,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,47,80.967,HARD,18,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,48,81.784,HARD,19,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,49,80.94,HARD,20,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,50,81.147,HARD,21,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,51,83.892,HARD,22,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,52,82.938,HARD,23,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,53,81.932,HARD,24,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,54,80.894,HARD,25,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,55,80.638,HARD,26,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,56,80.584,HARD,27,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,57,82.164,HARD,28,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,58,81.049,HARD,29,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,59,80.796,HARD,30,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,60,80.996,HARD,31,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,61,81.022,HARD,32,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,62,80.994,HARD,33,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,63,81.008,HARD,34,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,64,81.366,HARD,35,3,True,,,1,True,False,False
+MAG,20,Haas F1 Team,65,81.45,HARD,36,3,True,,,1,True,False,False
+NOR,4,McLaren,1,83.953,SOFT,1,1,True,,,1,False,False,False
+NOR,4,McLaren,2,80.215,SOFT,2,1,True,,,1,True,False,False
+NOR,4,McLaren,3,80.243,SOFT,3,1,True,,,1,True,False,False
+NOR,4,McLaren,4,80.702,SOFT,4,1,True,,,1,True,False,False
+NOR,4,McLaren,5,81.134,SOFT,5,1,True,,,1,True,False,False
+NOR,4,McLaren,6,81.056,SOFT,6,1,True,,,1,True,False,False
+NOR,4,McLaren,7,81.293,SOFT,7,1,True,,,1,True,False,False
+NOR,4,McLaren,8,81.443,SOFT,8,1,True,,,1,True,False,False
+NOR,4,McLaren,9,81.143,SOFT,9,1,True,,,1,True,False,False
+NOR,4,McLaren,10,81.223,SOFT,10,1,True,,,1,True,False,False
+NOR,4,McLaren,11,81.285,SOFT,11,1,True,,,1,True,False,False
+NOR,4,McLaren,12,81.354,SOFT,12,1,True,,,1,True,False,False
+NOR,4,McLaren,13,81.432,SOFT,13,1,True,,,1,True,False,False
+NOR,4,McLaren,14,81.66,SOFT,14,1,True,,,1,True,False,False
+NOR,4,McLaren,15,81.541,SOFT,15,1,True,,,1,True,False,False
+NOR,4,McLaren,16,80.471,SOFT,16,1,True,,,1,True,False,False
+NOR,4,McLaren,17,80.908,SOFT,17,1,True,,,1,True,False,False
+NOR,4,McLaren,18,80.447,SOFT,18,1,True,,,1,True,False,False
+NOR,4,McLaren,19,80.635,SOFT,19,1,True,,,1,True,False,False
+NOR,4,McLaren,20,80.816,SOFT,20,1,True,,,1,True,False,False
+NOR,4,McLaren,21,80.907,SOFT,21,1,True,,,1,True,False,False
+NOR,4,McLaren,22,80.928,SOFT,22,1,True,,,1,True,False,False
+NOR,4,McLaren,23,85.185,SOFT,23,1,True,5284.732,,1,False,False,False
+NOR,4,McLaren,24,97.673,MEDIUM,1,2,True,,5306.174,1,False,False,False
+NOR,4,McLaren,25,78.503,MEDIUM,2,2,True,,,1,True,False,False
+NOR,4,McLaren,26,79.856,MEDIUM,3,2,True,,,1,True,False,False
+NOR,4,McLaren,27,79.317,MEDIUM,4,2,True,,,1,True,False,False
+NOR,4,McLaren,28,79.835,MEDIUM,5,2,True,,,1,True,False,False
+NOR,4,McLaren,29,79.72,MEDIUM,6,2,True,,,1,True,False,False
+NOR,4,McLaren,30,79.389,MEDIUM,7,2,True,,,1,True,False,False
+NOR,4,McLaren,31,80.145,MEDIUM,8,2,True,,,1,True,False,False
+NOR,4,McLaren,32,79.868,MEDIUM,9,2,True,,,1,True,False,False
+NOR,4,McLaren,33,80.09,MEDIUM,10,2,True,,,1,True,False,False
+NOR,4,McLaren,34,79.855,MEDIUM,11,2,True,,,1,True,False,False
+NOR,4,McLaren,35,80.478,MEDIUM,12,2,True,,,1,True,False,False
+NOR,4,McLaren,36,79.447,MEDIUM,13,2,True,,,1,True,False,False
+NOR,4,McLaren,37,79.225,MEDIUM,14,2,True,,,1,True,False,False
+NOR,4,McLaren,38,79.307,MEDIUM,15,2,True,,,1,True,False,False
+NOR,4,McLaren,39,79.215,MEDIUM,16,2,True,,,1,True,False,False
+NOR,4,McLaren,40,79.745,MEDIUM,17,2,True,,,1,True,False,False
+NOR,4,McLaren,41,78.911,MEDIUM,18,2,True,,,1,True,False,False
+NOR,4,McLaren,42,79.511,MEDIUM,19,2,True,,,1,True,False,False
+NOR,4,McLaren,43,79.499,MEDIUM,20,2,True,,,1,True,False,False
+NOR,4,McLaren,44,79.457,MEDIUM,21,2,True,,,1,True,False,False
+NOR,4,McLaren,45,78.754,MEDIUM,22,2,True,,,1,True,False,False
+NOR,4,McLaren,46,79.419,MEDIUM,23,2,True,,,1,True,False,False
+NOR,4,McLaren,47,82.986,MEDIUM,24,2,True,7214.798,,1,False,False,False
+NOR,4,McLaren,48,97.126,SOFT,4,3,False,,7237.426,1,False,False,False
+NOR,4,McLaren,49,77.377,SOFT,5,3,False,,,1,True,False,False
+NOR,4,McLaren,50,77.94,SOFT,6,3,False,,,1,True,False,False
+NOR,4,McLaren,51,77.115,SOFT,7,3,False,,,1,True,False,False
+NOR,4,McLaren,52,77.654,SOFT,8,3,False,,,1,True,False,False
+NOR,4,McLaren,53,77.914,SOFT,9,3,False,,,1,True,False,False
+NOR,4,McLaren,54,77.987,SOFT,10,3,False,,,1,True,False,False
+NOR,4,McLaren,55,78.363,SOFT,11,3,False,,,1,True,False,False
+NOR,4,McLaren,56,77.627,SOFT,12,3,False,,,1,True,False,False
+NOR,4,McLaren,57,77.893,SOFT,13,3,False,,,1,True,False,False
+NOR,4,McLaren,58,78.259,SOFT,14,3,False,,,1,True,False,False
+NOR,4,McLaren,59,77.945,SOFT,15,3,False,,,1,True,False,False
+NOR,4,McLaren,60,78.271,SOFT,16,3,False,,,1,True,False,False
+NOR,4,McLaren,61,77.805,SOFT,17,3,False,,,1,True,False,False
+NOR,4,McLaren,62,78.08,SOFT,18,3,False,,,1,True,False,False
+NOR,4,McLaren,63,78.174,SOFT,19,3,False,,,1,True,False,False
+NOR,4,McLaren,64,78.282,SOFT,20,3,False,,,1,True,False,False
+NOR,4,McLaren,65,78.773,SOFT,21,3,False,,,1,True,False,False
+NOR,4,McLaren,66,79.682,SOFT,22,3,False,,,1,True,True,False
+OCO,31,Alpine,1,87.46,SOFT,4,1,False,,,1,False,False,False
+OCO,31,Alpine,2,82.017,SOFT,5,1,False,,,1,True,False,False
+OCO,31,Alpine,3,80.809,SOFT,6,1,False,,,1,True,False,False
+OCO,31,Alpine,4,81.255,SOFT,7,1,False,,,1,True,False,False
+OCO,31,Alpine,5,81.536,SOFT,8,1,False,,,1,True,False,False
+OCO,31,Alpine,6,81.29,SOFT,9,1,False,,,1,True,False,False
+OCO,31,Alpine,7,81.593,SOFT,10,1,False,,,1,True,False,False
+OCO,31,Alpine,8,81.784,SOFT,11,1,False,,,1,True,False,False
+OCO,31,Alpine,9,81.79,SOFT,12,1,False,,,1,True,False,False
+OCO,31,Alpine,10,81.756,SOFT,13,1,False,,,1,True,False,False
+OCO,31,Alpine,11,81.875,SOFT,14,1,False,,,1,True,False,False
+OCO,31,Alpine,12,81.905,SOFT,15,1,False,,,1,True,False,False
+OCO,31,Alpine,13,86.687,SOFT,16,1,False,4486.447,,1,False,False,False
+OCO,31,Alpine,14,98.526,MEDIUM,1,2,True,,4508.306,1,False,False,False
+OCO,31,Alpine,15,79.883,MEDIUM,2,2,True,,,1,True,False,False
+OCO,31,Alpine,16,80.224,MEDIUM,3,2,True,,,1,True,False,False
+OCO,31,Alpine,17,81.541,MEDIUM,4,2,True,,,1,True,False,False
+OCO,31,Alpine,18,80.571,MEDIUM,5,2,True,,,1,True,False,False
+OCO,31,Alpine,19,81.026,MEDIUM,6,2,True,,,1,True,False,False
+OCO,31,Alpine,20,80.662,MEDIUM,7,2,True,,,1,True,False,False
+OCO,31,Alpine,21,80.768,MEDIUM,8,2,True,,,1,True,False,False
+OCO,31,Alpine,22,80.734,MEDIUM,9,2,True,,,1,True,False,False
+OCO,31,Alpine,23,80.949,MEDIUM,10,2,True,,,1,True,False,False
+OCO,31,Alpine,24,80.57,MEDIUM,11,2,True,,,1,True,False,False
+OCO,31,Alpine,25,81.357,MEDIUM,12,2,True,,,1,True,False,False
+OCO,31,Alpine,26,81.033,MEDIUM,13,2,True,,,1,True,False,False
+OCO,31,Alpine,27,81.269,MEDIUM,14,2,True,,,1,True,False,False
+OCO,31,Alpine,28,81.644,MEDIUM,15,2,True,,,1,True,False,False
+OCO,31,Alpine,29,82.216,MEDIUM,16,2,True,,,1,True,False,False
+OCO,31,Alpine,30,83.348,MEDIUM,17,2,True,,,1,True,False,False
+OCO,31,Alpine,31,81.776,MEDIUM,18,2,True,,,1,True,False,False
+OCO,31,Alpine,32,81.194,MEDIUM,19,2,True,,,1,True,False,False
+OCO,31,Alpine,33,81.433,MEDIUM,20,2,True,,,1,True,False,False
+OCO,31,Alpine,34,81.479,MEDIUM,21,2,True,,,1,True,False,False
+OCO,31,Alpine,35,81.702,MEDIUM,22,2,True,,,1,True,False,False
+OCO,31,Alpine,36,81.423,MEDIUM,23,2,True,,,1,True,False,False
+OCO,31,Alpine,37,85.378,MEDIUM,24,2,True,6457.079,,1,False,False,False
+OCO,31,Alpine,38,97.672,HARD,1,3,True,,6479.081,1,False,False,False
+OCO,31,Alpine,39,81.476,HARD,2,3,True,,,1,True,False,False
+OCO,31,Alpine,40,79.592,HARD,3,3,True,,,1,True,False,False
+OCO,31,Alpine,41,79.889,HARD,4,3,True,,,1,True,False,False
+OCO,31,Alpine,42,79.705,HARD,5,3,True,,,1,True,False,False
+OCO,31,Alpine,43,79.626,HARD,6,3,True,,,1,True,False,False
+OCO,31,Alpine,44,79.81,HARD,7,3,True,,,1,True,False,False
+OCO,31,Alpine,45,79.706,HARD,8,3,True,,,1,True,False,False
+OCO,31,Alpine,46,79.525,HARD,9,3,True,,,1,True,False,False
+OCO,31,Alpine,47,79.802,HARD,10,3,True,,,1,True,False,False
+OCO,31,Alpine,48,79.468,HARD,11,3,True,,,1,True,False,False
+OCO,31,Alpine,49,79.614,HARD,12,3,True,,,1,True,False,False
+OCO,31,Alpine,50,79.601,HARD,13,3,True,,,1,True,False,False
+OCO,31,Alpine,51,80.01,HARD,14,3,True,,,1,True,False,False
+OCO,31,Alpine,52,79.321,HARD,15,3,True,,,1,True,False,False
+OCO,31,Alpine,53,79.061,HARD,16,3,True,,,1,True,False,False
+OCO,31,Alpine,54,78.982,HARD,17,3,True,,,1,True,False,False
+OCO,31,Alpine,55,79.284,HARD,18,3,True,,,1,True,False,False
+OCO,31,Alpine,56,79.26,HARD,19,3,True,,,1,True,False,False
+OCO,31,Alpine,57,79.324,HARD,20,3,True,,,1,True,False,False
+OCO,31,Alpine,58,79.564,HARD,21,3,True,,,1,True,False,False
+OCO,31,Alpine,59,79.796,HARD,22,3,True,,,1,True,False,False
+OCO,31,Alpine,60,79.896,HARD,23,3,True,,,1,True,False,False
+OCO,31,Alpine,61,80.041,HARD,24,3,True,,,1,True,False,False
+OCO,31,Alpine,62,79.687,HARD,25,3,True,,,1,True,False,False
+OCO,31,Alpine,63,79.587,HARD,26,3,True,,,1,True,False,False
+OCO,31,Alpine,64,79.751,HARD,27,3,True,,,1,True,False,False
+OCO,31,Alpine,65,79.94,HARD,28,3,True,,,1,True,False,False
+OCO,31,Alpine,66,80.663,HARD,29,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,1,88.615,SOFT,4,1,False,,,1,False,False,False
+PER,11,Red Bull Racing,2,82.234,SOFT,5,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,3,81.849,SOFT,6,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,4,82.097,SOFT,7,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,5,81.655,SOFT,8,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,6,81.526,SOFT,9,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,7,81.49,SOFT,10,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,8,82.01,SOFT,11,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,9,81.481,SOFT,12,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,10,81.68,SOFT,13,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,11,81.734,SOFT,14,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,12,81.983,SOFT,15,1,False,,,1,True,False,False
+PER,11,Red Bull Racing,13,85.586,SOFT,16,1,False,4488.6,,1,False,False,False
+PER,11,Red Bull Racing,14,99.168,SOFT,4,2,False,,4510.785,1,False,False,False
+PER,11,Red Bull Racing,15,80.167,SOFT,5,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,16,80.583,SOFT,6,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,17,80.42,SOFT,7,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,18,80.162,SOFT,8,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,19,80.559,SOFT,9,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,20,80.661,SOFT,10,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,21,81.033,SOFT,11,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,22,81.205,SOFT,12,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,23,81.082,SOFT,13,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,24,80.609,SOFT,14,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,25,80.593,SOFT,15,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,26,80.821,SOFT,16,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,27,80.918,SOFT,17,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,28,82.179,SOFT,18,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,29,81.234,SOFT,19,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,30,81.403,SOFT,20,2,False,,,1,True,False,False
+PER,11,Red Bull Racing,31,85.42,SOFT,21,2,False,5966.906,,1,False,False,False
+PER,11,Red Bull Racing,32,96.491,MEDIUM,1,3,True,,5988.261,1,False,False,False
+PER,11,Red Bull Racing,33,78.652,MEDIUM,2,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,34,79.548,MEDIUM,3,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,35,79.316,MEDIUM,4,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,36,78.936,MEDIUM,5,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,37,79.059,MEDIUM,6,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,38,79.488,MEDIUM,7,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,39,78.99,MEDIUM,8,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,40,79.367,MEDIUM,9,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,41,79.387,MEDIUM,10,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,42,79.072,MEDIUM,11,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,43,79.48,MEDIUM,12,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,44,79.617,MEDIUM,13,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,45,79.469,MEDIUM,14,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,46,79.406,MEDIUM,15,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,47,79.846,MEDIUM,16,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,48,79.811,MEDIUM,17,3,True,,,1,True,False,False
+PER,11,Red Bull Racing,49,83.203,MEDIUM,18,3,True,7416.017,,1,False,False,False
+PER,11,Red Bull Racing,50,96.99,SOFT,4,4,False,,7437.454,1,False,False,False
+PER,11,Red Bull Racing,51,77.785,SOFT,5,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,52,78.373,SOFT,6,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,53,78.29,SOFT,7,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,54,78.43,SOFT,8,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,55,78.54,SOFT,9,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,56,78.572,SOFT,10,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,57,78.935,SOFT,11,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,58,79.305,SOFT,12,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,59,79.193,SOFT,13,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,60,79.017,SOFT,14,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,61,78.772,SOFT,15,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,62,78.934,SOFT,16,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,63,79.688,SOFT,17,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,64,79.357,SOFT,18,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,65,79.124,SOFT,19,4,False,,,1,True,False,False
+PER,11,Red Bull Racing,66,79.151,SOFT,20,4,False,,,1,True,False,False
+PIA,81,McLaren,1,87.073,SOFT,4,1,False,,,1,False,False,False
+PIA,81,McLaren,2,81.607,SOFT,5,1,False,,,1,True,False,False
+PIA,81,McLaren,3,80.765,SOFT,6,1,False,,,1,True,False,False
+PIA,81,McLaren,4,80.797,SOFT,7,1,False,,,1,True,False,False
+PIA,81,McLaren,5,81.215,SOFT,8,1,False,,,1,True,False,False
+PIA,81,McLaren,6,81.056,SOFT,9,1,False,,,1,True,False,False
+PIA,81,McLaren,7,81.416,SOFT,10,1,False,,,1,True,False,False
+PIA,81,McLaren,8,81.53,SOFT,11,1,False,,,1,True,False,False
+PIA,81,McLaren,9,81.5,SOFT,12,1,False,,,1,True,False,False
+PIA,81,McLaren,10,82.049,SOFT,13,1,False,,,1,True,False,False
+PIA,81,McLaren,11,81.486,SOFT,14,1,False,,,1,True,False,False
+PIA,81,McLaren,12,81.683,SOFT,15,1,False,,,1,True,False,False
+PIA,81,McLaren,13,81.918,SOFT,16,1,False,,,1,True,False,False
+PIA,81,McLaren,14,82.316,SOFT,17,1,False,,,1,True,False,False
+PIA,81,McLaren,15,81.492,SOFT,18,1,False,,,1,True,False,False
+PIA,81,McLaren,16,81.532,SOFT,19,1,False,,,1,True,False,False
+PIA,81,McLaren,17,81.853,SOFT,20,1,False,,,1,True,False,False
+PIA,81,McLaren,18,81.505,SOFT,21,1,False,,,1,True,False,False
+PIA,81,McLaren,19,81.727,SOFT,22,1,False,,,1,True,False,False
+PIA,81,McLaren,20,81.883,SOFT,23,1,False,,,1,True,False,False
+PIA,81,McLaren,21,87.064,SOFT,24,1,False,5138.146,,1,False,False,False
+PIA,81,McLaren,22,99.096,MEDIUM,1,2,True,,5160.29,1,False,False,False
+PIA,81,McLaren,23,79.833,MEDIUM,2,2,True,,,1,True,False,False
+PIA,81,McLaren,24,79.991,MEDIUM,3,2,True,,,1,True,False,False
+PIA,81,McLaren,25,79.731,MEDIUM,4,2,True,,,1,True,False,False
+PIA,81,McLaren,26,79.853,MEDIUM,5,2,True,,,1,True,False,False
+PIA,81,McLaren,27,80.231,MEDIUM,6,2,True,,,1,True,False,False
+PIA,81,McLaren,28,80.626,MEDIUM,7,2,True,,,1,True,False,False
+PIA,81,McLaren,29,79.823,MEDIUM,8,2,True,,,1,True,False,False
+PIA,81,McLaren,30,80.01,MEDIUM,9,2,True,,,1,True,False,False
+PIA,81,McLaren,31,79.875,MEDIUM,10,2,True,,,1,True,False,False
+PIA,81,McLaren,32,80.425,MEDIUM,11,2,True,,,1,True,False,False
+PIA,81,McLaren,33,80.543,MEDIUM,12,2,True,,,1,True,False,False
+PIA,81,McLaren,34,79.656,MEDIUM,13,2,True,,,1,True,False,False
+PIA,81,McLaren,35,79.796,MEDIUM,14,2,True,,,1,True,False,False
+PIA,81,McLaren,36,79.728,MEDIUM,15,2,True,,,1,True,False,False
+PIA,81,McLaren,37,79.661,MEDIUM,16,2,True,,,1,True,False,False
+PIA,81,McLaren,38,79.785,MEDIUM,17,2,True,,,1,True,False,False
+PIA,81,McLaren,39,79.78,MEDIUM,18,2,True,,,1,True,False,False
+PIA,81,McLaren,40,79.659,MEDIUM,19,2,True,,,1,True,False,False
+PIA,81,McLaren,41,79.622,MEDIUM,20,2,True,,,1,True,False,False
+PIA,81,McLaren,42,79.93,MEDIUM,21,2,True,,,1,True,False,False
+PIA,81,McLaren,43,80.15,MEDIUM,22,2,True,,,1,True,False,False
+PIA,81,McLaren,44,79.925,MEDIUM,23,2,True,,,1,True,False,False
+PIA,81,McLaren,45,80.667,MEDIUM,24,2,True,,,1,True,False,False
+PIA,81,McLaren,46,84.084,MEDIUM,25,2,True,7160.559,,1,False,False,False
+PIA,81,McLaren,47,97.819,SOFT,4,3,False,,7183.07,1,False,False,False
+PIA,81,McLaren,48,79.317,SOFT,5,3,False,,,1,True,False,False
+PIA,81,McLaren,49,78.159,SOFT,6,3,False,,,1,True,False,False
+PIA,81,McLaren,50,78.257,SOFT,7,3,False,,,1,True,False,False
+PIA,81,McLaren,51,78.181,SOFT,8,3,False,,,1,True,False,False
+PIA,81,McLaren,52,78.492,SOFT,9,3,False,,,1,True,False,False
+PIA,81,McLaren,53,78.223,SOFT,10,3,False,,,1,True,False,False
+PIA,81,McLaren,54,78.354,SOFT,11,3,False,,,1,True,False,False
+PIA,81,McLaren,55,77.941,SOFT,12,3,False,,,1,True,False,False
+PIA,81,McLaren,56,77.874,SOFT,13,3,False,,,1,True,False,False
+PIA,81,McLaren,57,78.293,SOFT,14,3,False,,,1,True,False,False
+PIA,81,McLaren,58,78.483,SOFT,15,3,False,,,1,True,False,False
+PIA,81,McLaren,59,78.337,SOFT,16,3,False,,,1,True,False,False
+PIA,81,McLaren,60,78.129,SOFT,17,3,False,,,1,True,False,False
+PIA,81,McLaren,61,77.977,SOFT,18,3,False,,,1,True,False,False
+PIA,81,McLaren,62,78.186,SOFT,19,3,False,,,1,True,False,False
+PIA,81,McLaren,63,78.587,SOFT,20,3,False,,,1,True,False,False
+PIA,81,McLaren,64,78.84,SOFT,21,3,False,,,1,True,False,False
+PIA,81,McLaren,65,79.297,SOFT,22,3,False,,,1,True,False,False
+PIA,81,McLaren,66,79.294,SOFT,23,3,False,,,1,True,False,False
+RIC,3,RB,1,91.751,SOFT,1,1,True,,,1,False,False,False
+RIC,3,RB,2,82.721,SOFT,2,1,True,,,1,True,False,False
+RIC,3,RB,3,82.652,SOFT,3,1,True,,,1,True,False,False
+RIC,3,RB,4,82.374,SOFT,4,1,True,,,1,True,False,False
+RIC,3,RB,5,83.005,SOFT,5,1,True,,,1,True,False,False
+RIC,3,RB,6,82.92,SOFT,6,1,True,,,1,True,False,False
+RIC,3,RB,7,83.484,SOFT,7,1,True,,,1,True,False,False
+RIC,3,RB,8,83.066,SOFT,8,1,True,,,1,True,False,False
+RIC,3,RB,9,82.436,SOFT,9,1,True,,,1,True,False,False
+RIC,3,RB,10,81.77,SOFT,10,1,True,,,1,True,False,False
+RIC,3,RB,11,82.102,SOFT,11,1,True,,,1,True,False,False
+RIC,3,RB,12,81.857,SOFT,12,1,True,,,1,True,False,False
+RIC,3,RB,13,81.974,SOFT,13,1,True,,,1,True,False,False
+RIC,3,RB,14,81.902,SOFT,14,1,True,,,1,True,False,False
+RIC,3,RB,15,82.433,SOFT,15,1,True,,,1,True,False,False
+RIC,3,RB,16,86.262,SOFT,16,1,True,4747.482,,1,False,False,False
+RIC,3,RB,17,100.003,MEDIUM,1,2,True,,4769.735,1,False,False,False
+RIC,3,RB,18,80.858,MEDIUM,2,2,True,,,1,True,False,False
+RIC,3,RB,19,81.415,MEDIUM,3,2,True,,,1,True,False,False
+RIC,3,RB,20,81.881,MEDIUM,4,2,True,,,1,True,False,False
+RIC,3,RB,21,80.964,MEDIUM,5,2,True,,,1,True,False,False
+RIC,3,RB,22,80.849,MEDIUM,6,2,True,,,1,True,False,False
+RIC,3,RB,23,81.358,MEDIUM,7,2,True,,,1,True,False,False
+RIC,3,RB,24,81.123,MEDIUM,8,2,True,,,1,True,False,False
+RIC,3,RB,25,81.122,MEDIUM,9,2,True,,,1,True,False,False
+RIC,3,RB,26,81.337,MEDIUM,10,2,True,,,1,True,False,False
+RIC,3,RB,27,81.663,MEDIUM,11,2,True,,,1,True,False,False
+RIC,3,RB,28,81.558,MEDIUM,12,2,True,,,1,True,False,False
+RIC,3,RB,29,81.43,MEDIUM,13,2,True,,,1,True,False,False
+RIC,3,RB,30,81.052,MEDIUM,14,2,True,,,1,True,False,False
+RIC,3,RB,31,81.542,MEDIUM,15,2,True,,,1,True,True,False
+RIC,3,RB,32,81.578,MEDIUM,16,2,True,,,1,True,False,False
+RIC,3,RB,33,81.117,MEDIUM,17,2,True,,,1,True,False,False
+RIC,3,RB,34,81.033,MEDIUM,18,2,True,,,1,True,False,False
+RIC,3,RB,35,81.17,MEDIUM,19,2,True,,,1,True,False,False
+RIC,3,RB,36,81.059,MEDIUM,20,2,True,,,1,True,False,False
+RIC,3,RB,37,81.14,MEDIUM,21,2,True,,,1,True,False,False
+RIC,3,RB,38,81.188,MEDIUM,22,2,True,,,1,True,False,False
+RIC,3,RB,39,82.205,MEDIUM,23,2,True,,,1,True,False,False
+RIC,3,RB,40,82.415,MEDIUM,24,2,True,,,1,True,False,False
+RIC,3,RB,41,81.54,MEDIUM,25,2,True,,,1,True,False,False
+RIC,3,RB,42,84.891,MEDIUM,26,2,True,6884.918,,1,False,False,False
+RIC,3,RB,43,101.373,HARD,1,3,True,,6907.058,1,False,False,False
+RIC,3,RB,44,81.034,HARD,2,3,True,,,1,True,False,False
+RIC,3,RB,45,82.469,HARD,3,3,True,,,1,True,False,False
+RIC,3,RB,46,80.945,HARD,4,3,True,,,1,True,False,False
+RIC,3,RB,47,80.93,HARD,5,3,True,,,1,True,False,False
+RIC,3,RB,48,83.762,HARD,6,3,True,,,1,True,False,False
+RIC,3,RB,49,81.912,HARD,7,3,True,,,1,True,False,False
+RIC,3,RB,50,79.843,HARD,8,3,True,,,1,True,False,False
+RIC,3,RB,51,79.585,HARD,9,3,True,,,1,True,False,False
+RIC,3,RB,52,81.027,HARD,10,3,True,,,1,True,False,False
+RIC,3,RB,53,80.084,HARD,11,3,True,,,1,True,False,False
+RIC,3,RB,54,80.277,HARD,12,3,True,,,1,True,False,False
+RIC,3,RB,55,80.999,HARD,13,3,True,,,1,True,False,False
+RIC,3,RB,56,80.128,HARD,14,3,True,,,1,True,False,False
+RIC,3,RB,57,79.768,HARD,15,3,True,,,1,True,False,False
+RIC,3,RB,58,81.548,HARD,16,3,True,,,1,True,False,False
+RIC,3,RB,59,79.996,HARD,17,3,True,,,1,True,False,False
+RIC,3,RB,60,79.556,HARD,18,3,True,,,1,True,False,False
+RIC,3,RB,61,79.45,HARD,19,3,True,,,1,True,False,False
+RIC,3,RB,62,79.8,HARD,20,3,True,,,1,True,False,False
+RIC,3,RB,63,79.87,HARD,21,3,True,,,1,True,False,False
+RIC,3,RB,64,80.194,HARD,22,3,True,,,1,True,False,False
+RIC,3,RB,65,79.527,HARD,23,3,True,,,1,True,False,False
+RUS,63,Mercedes,1,82.568,SOFT,4,1,False,,,1,False,False,False
+RUS,63,Mercedes,2,79.857,SOFT,5,1,False,,,1,True,False,False
+RUS,63,Mercedes,3,81.103,SOFT,6,1,False,,,1,True,False,False
+RUS,63,Mercedes,4,80.843,SOFT,7,1,False,,,1,True,False,False
+RUS,63,Mercedes,5,80.923,SOFT,8,1,False,,,1,True,False,False
+RUS,63,Mercedes,6,81.07,SOFT,9,1,False,,,1,True,False,False
+RUS,63,Mercedes,7,81.306,SOFT,10,1,False,,,1,True,False,False
+RUS,63,Mercedes,8,81.436,SOFT,11,1,False,,,1,True,False,False
+RUS,63,Mercedes,9,81.168,SOFT,12,1,False,,,1,True,False,False
+RUS,63,Mercedes,10,81.308,SOFT,13,1,False,,,1,True,False,False
+RUS,63,Mercedes,11,81.061,SOFT,14,1,False,,,1,True,False,False
+RUS,63,Mercedes,12,81.383,SOFT,15,1,False,,,1,True,False,False
+RUS,63,Mercedes,13,81.365,SOFT,16,1,False,,,1,True,False,False
+RUS,63,Mercedes,14,81.482,SOFT,17,1,False,,,1,True,False,False
+RUS,63,Mercedes,15,85.364,SOFT,18,1,False,4636.96,,1,False,False,False
+RUS,63,Mercedes,16,100.24,MEDIUM,1,2,True,,4661.885,1,False,False,False
+RUS,63,Mercedes,17,80.277,MEDIUM,2,2,True,,,1,True,False,False
+RUS,63,Mercedes,18,79.511,MEDIUM,3,2,True,,,1,True,False,False
+RUS,63,Mercedes,19,79.539,MEDIUM,4,2,True,,,1,True,False,False
+RUS,63,Mercedes,20,79.972,MEDIUM,5,2,True,,,1,True,False,False
+RUS,63,Mercedes,21,80.34,MEDIUM,6,2,True,,,1,True,False,False
+RUS,63,Mercedes,22,80.093,MEDIUM,7,2,True,,,1,True,False,False
+RUS,63,Mercedes,23,79.871,MEDIUM,8,2,True,,,1,True,False,False
+RUS,63,Mercedes,24,80.032,MEDIUM,9,2,True,,,1,True,False,False
+RUS,63,Mercedes,25,79.772,MEDIUM,10,2,True,,,1,True,False,False
+RUS,63,Mercedes,26,80.279,MEDIUM,11,2,True,,,1,True,False,False
+RUS,63,Mercedes,27,80.222,MEDIUM,12,2,True,,,1,True,False,False
+RUS,63,Mercedes,28,80.201,MEDIUM,13,2,True,,,1,True,False,False
+RUS,63,Mercedes,29,80.027,MEDIUM,14,2,True,,,1,True,False,False
+RUS,63,Mercedes,30,80.038,MEDIUM,15,2,True,,,1,True,False,False
+RUS,63,Mercedes,31,80.338,MEDIUM,16,2,True,,,1,True,False,False
+RUS,63,Mercedes,32,80.301,MEDIUM,17,2,True,,,1,True,False,False
+RUS,63,Mercedes,33,80.178,MEDIUM,18,2,True,,,1,True,False,False
+RUS,63,Mercedes,34,80.204,MEDIUM,19,2,True,,,1,True,False,False
+RUS,63,Mercedes,35,82.129,MEDIUM,20,2,True,,,1,True,False,False
+RUS,63,Mercedes,36,84.372,MEDIUM,21,2,True,6344.829,,1,False,False,False
+RUS,63,Mercedes,37,99.351,HARD,1,3,True,,6367.602,1,False,False,False
+RUS,63,Mercedes,38,78.367,HARD,2,3,True,,,1,True,False,False
+RUS,63,Mercedes,39,78.964,HARD,3,3,True,,,1,True,False,False
+RUS,63,Mercedes,40,79.428,HARD,4,3,True,,,1,True,False,False
+RUS,63,Mercedes,41,78.982,HARD,5,3,True,,,1,True,False,False
+RUS,63,Mercedes,42,79.033,HARD,6,3,True,,,1,True,False,False
+RUS,63,Mercedes,43,79.306,HARD,7,3,True,,,1,True,False,False
+RUS,63,Mercedes,44,79.019,HARD,8,3,True,,,1,True,False,False
+RUS,63,Mercedes,45,79.632,HARD,9,3,True,,,1,True,False,False
+RUS,63,Mercedes,46,78.291,HARD,10,3,True,,,1,True,False,False
+RUS,63,Mercedes,47,78.486,HARD,11,3,True,,,1,True,False,False
+RUS,63,Mercedes,48,80.06,HARD,12,3,True,,,1,True,False,False
+RUS,63,Mercedes,49,78.681,HARD,13,3,True,,,1,True,False,False
+RUS,63,Mercedes,50,78.29,HARD,14,3,True,,,1,True,False,False
+RUS,63,Mercedes,51,78.726,HARD,15,3,True,,,1,True,False,False
+RUS,63,Mercedes,52,80.241,HARD,16,3,True,,,1,True,False,False
+RUS,63,Mercedes,53,78.863,HARD,17,3,True,,,1,True,False,False
+RUS,63,Mercedes,54,78.86,HARD,18,3,True,,,1,True,False,False
+RUS,63,Mercedes,55,78.572,HARD,19,3,True,,,1,True,False,False
+RUS,63,Mercedes,56,78.792,HARD,20,3,True,,,1,True,False,False
+RUS,63,Mercedes,57,78.956,HARD,21,3,True,,,1,True,False,False
+RUS,63,Mercedes,58,78.641,HARD,22,3,True,,,1,True,False,False
+RUS,63,Mercedes,59,78.877,HARD,23,3,True,,,1,True,False,False
+RUS,63,Mercedes,60,79.108,HARD,24,3,True,,,1,True,False,False
+RUS,63,Mercedes,61,79.267,HARD,25,3,True,,,1,True,False,False
+RUS,63,Mercedes,62,79.304,HARD,26,3,True,,,1,True,False,False
+RUS,63,Mercedes,63,79.52,HARD,27,3,True,,,1,True,False,False
+RUS,63,Mercedes,64,79.372,HARD,28,3,True,,,1,True,False,False
+RUS,63,Mercedes,65,79.634,HARD,29,3,True,,,1,True,False,False
+RUS,63,Mercedes,66,79.751,HARD,30,3,True,,,1,True,False,False
+SAI,55,Ferrari,1,86.085,SOFT,1,1,True,,,1,False,False,False
+SAI,55,Ferrari,2,80.666,SOFT,2,1,True,,,1,True,False,False
+SAI,55,Ferrari,3,80.046,SOFT,3,1,True,,,1,True,True,False
+SAI,55,Ferrari,4,80.626,SOFT,4,1,True,,,1,True,False,False
+SAI,55,Ferrari,5,80.8,SOFT,5,1,True,,,1,True,False,False
+SAI,55,Ferrari,6,81.217,SOFT,6,1,True,,,1,True,False,False
+SAI,55,Ferrari,7,81.146,SOFT,7,1,True,,,1,True,False,False
+SAI,55,Ferrari,8,81.309,SOFT,8,1,True,,,1,True,False,False
+SAI,55,Ferrari,9,81.221,SOFT,9,1,True,,,1,True,False,False
+SAI,55,Ferrari,10,81.052,SOFT,10,1,True,,,1,True,False,False
+SAI,55,Ferrari,11,81.459,SOFT,11,1,True,,,1,True,False,False
+SAI,55,Ferrari,12,81.62,SOFT,12,1,True,,,1,True,False,False
+SAI,55,Ferrari,13,81.163,SOFT,13,1,True,,,1,True,False,False
+SAI,55,Ferrari,14,81.646,SOFT,14,1,True,,,1,True,False,False
+SAI,55,Ferrari,15,85.427,SOFT,15,1,True,4639.923,,1,False,False,False
+SAI,55,Ferrari,16,98.064,MEDIUM,1,2,True,,4662.233,1,False,False,False
+SAI,55,Ferrari,17,80.665,MEDIUM,2,2,True,,,1,True,False,False
+SAI,55,Ferrari,18,79.85,MEDIUM,3,2,True,,,1,True,False,False
+SAI,55,Ferrari,19,81.079,MEDIUM,4,2,True,,,1,True,True,False
+SAI,55,Ferrari,20,80.0,MEDIUM,5,2,True,,,1,True,False,False
+SAI,55,Ferrari,21,80.125,MEDIUM,6,2,True,,,1,True,False,False
+SAI,55,Ferrari,22,79.952,MEDIUM,7,2,True,,,1,True,False,False
+SAI,55,Ferrari,23,80.261,MEDIUM,8,2,True,,,1,True,False,False
+SAI,55,Ferrari,24,80.205,MEDIUM,9,2,True,,,1,True,False,False
+SAI,55,Ferrari,25,79.709,MEDIUM,10,2,True,,,1,True,False,False
+SAI,55,Ferrari,26,80.273,MEDIUM,11,2,True,,,1,True,False,False
+SAI,55,Ferrari,27,81.788,MEDIUM,12,2,True,,,1,True,False,False
+SAI,55,Ferrari,28,80.458,MEDIUM,13,2,True,,,1,True,False,False
+SAI,55,Ferrari,29,80.061,MEDIUM,14,2,True,,,1,True,False,False
+SAI,55,Ferrari,30,80.376,MEDIUM,15,2,True,,,1,True,False,False
+SAI,55,Ferrari,31,80.642,MEDIUM,16,2,True,,,1,True,False,False
+SAI,55,Ferrari,32,80.183,MEDIUM,17,2,True,,,1,True,False,False
+SAI,55,Ferrari,33,80.145,MEDIUM,18,2,True,,,1,True,False,False
+SAI,55,Ferrari,34,80.231,MEDIUM,19,2,True,,,1,True,False,False
+SAI,55,Ferrari,35,80.708,MEDIUM,20,2,True,,,1,True,False,False
+SAI,55,Ferrari,36,83.733,MEDIUM,21,2,True,6348.748,,1,False,False,False
+SAI,55,Ferrari,37,98.592,HARD,1,3,True,,6370.881,1,False,False,False
+SAI,55,Ferrari,38,78.86,HARD,2,3,True,,,1,True,False,False
+SAI,55,Ferrari,39,78.539,HARD,3,3,True,,,1,True,False,False
+SAI,55,Ferrari,40,79.184,HARD,4,3,True,,,1,True,False,False
+SAI,55,Ferrari,41,78.909,HARD,5,3,True,,,1,True,False,False
+SAI,55,Ferrari,42,79.135,HARD,6,3,True,,,1,True,False,False
+SAI,55,Ferrari,43,79.157,HARD,7,3,True,,,1,True,False,False
+SAI,55,Ferrari,44,79.192,HARD,8,3,True,,,1,True,False,False
+SAI,55,Ferrari,45,79.136,HARD,9,3,True,,,1,True,False,False
+SAI,55,Ferrari,46,80.032,HARD,10,3,True,,,1,True,False,False
+SAI,55,Ferrari,47,79.02,HARD,11,3,True,,,1,True,False,False
+SAI,55,Ferrari,48,79.318,HARD,12,3,True,,,1,True,False,False
+SAI,55,Ferrari,49,79.52,HARD,13,3,True,,,1,True,False,False
+SAI,55,Ferrari,50,79.202,HARD,14,3,True,,,1,True,False,False
+SAI,55,Ferrari,51,79.046,HARD,15,3,True,,,1,True,False,False
+SAI,55,Ferrari,52,79.046,HARD,16,3,True,,,1,True,False,False
+SAI,55,Ferrari,53,79.259,HARD,17,3,True,,,1,True,False,False
+SAI,55,Ferrari,54,79.017,HARD,18,3,True,,,1,True,False,False
+SAI,55,Ferrari,55,81.334,HARD,19,3,True,,,1,True,False,False
+SAI,55,Ferrari,56,79.047,HARD,20,3,True,,,1,True,False,False
+SAI,55,Ferrari,57,78.97,HARD,21,3,True,,,1,True,False,False
+SAI,55,Ferrari,58,78.871,HARD,22,3,True,,,1,True,False,False
+SAI,55,Ferrari,59,78.978,HARD,23,3,True,,,1,True,False,False
+SAI,55,Ferrari,60,79.115,HARD,24,3,True,,,1,True,False,False
+SAI,55,Ferrari,61,79.151,HARD,25,3,True,,,1,True,False,False
+SAI,55,Ferrari,62,79.365,HARD,26,3,True,,,1,True,False,False
+SAI,55,Ferrari,63,79.479,HARD,27,3,True,,,1,True,False,False
+SAI,55,Ferrari,64,79.535,HARD,28,3,True,,,1,True,False,False
+SAI,55,Ferrari,65,79.612,HARD,29,3,True,,,1,True,False,False
+SAI,55,Ferrari,66,79.643,HARD,30,3,True,,,1,True,False,False
+SAR,2,Williams,1,91.507,SOFT,1,1,True,,,1,False,False,False
+SAR,2,Williams,2,83.613,SOFT,2,1,True,,,1,True,False,False
+SAR,2,Williams,3,82.491,SOFT,3,1,True,,,1,True,True,False
+SAR,2,Williams,4,82.557,SOFT,4,1,True,,,1,True,False,False
+SAR,2,Williams,5,82.869,SOFT,5,1,True,,,1,True,False,False
+SAR,2,Williams,6,83.637,SOFT,6,1,True,,,1,True,False,False
+SAR,2,Williams,7,83.369,SOFT,7,1,True,,,1,True,False,False
+SAR,2,Williams,8,83.345,SOFT,8,1,True,,,1,True,False,False
+SAR,2,Williams,9,82.787,SOFT,9,1,True,,,1,True,False,False
+SAR,2,Williams,10,82.871,SOFT,10,1,True,,,1,True,False,False
+SAR,2,Williams,11,82.588,SOFT,11,1,True,,,1,True,False,False
+SAR,2,Williams,12,82.461,SOFT,12,1,True,,,1,True,False,False
+SAR,2,Williams,13,83.105,SOFT,13,1,True,,,1,True,False,False
+SAR,2,Williams,14,86.379,SOFT,14,1,True,4588.18,,1,False,False,False
+SAR,2,Williams,15,99.619,MEDIUM,1,2,True,,4610.594,1,False,False,False
+SAR,2,Williams,16,80.908,MEDIUM,2,2,True,,,1,True,False,False
+SAR,2,Williams,17,81.077,MEDIUM,3,2,True,,,1,True,False,False
+SAR,2,Williams,18,81.379,MEDIUM,4,2,True,,,1,True,False,False
+SAR,2,Williams,19,81.554,MEDIUM,5,2,True,,,1,True,False,False
+SAR,2,Williams,20,81.622,MEDIUM,6,2,True,,,1,True,False,False
+SAR,2,Williams,21,81.34,MEDIUM,7,2,True,,,1,True,False,False
+SAR,2,Williams,22,81.884,MEDIUM,8,2,True,,,1,True,False,False
+SAR,2,Williams,23,81.942,MEDIUM,9,2,True,,,1,True,False,False
+SAR,2,Williams,24,83.109,MEDIUM,10,2,True,,,1,True,False,False
+SAR,2,Williams,25,82.33,MEDIUM,11,2,True,,,1,True,False,False
+SAR,2,Williams,26,82.547,MEDIUM,12,2,True,,,1,True,False,False
+SAR,2,Williams,27,82.578,MEDIUM,13,2,True,,,1,True,False,False
+SAR,2,Williams,28,82.587,MEDIUM,14,2,True,,,1,True,False,False
+SAR,2,Williams,29,82.425,MEDIUM,15,2,True,,,1,True,False,False
+SAR,2,Williams,30,82.812,MEDIUM,16,2,True,,,1,True,False,False
+SAR,2,Williams,31,82.721,MEDIUM,17,2,True,,,1,True,False,False
+SAR,2,Williams,32,82.444,MEDIUM,18,2,True,,,1,True,False,False
+SAR,2,Williams,33,82.943,MEDIUM,19,2,True,,,1,True,False,False
+SAR,2,Williams,34,85.825,MEDIUM,20,2,True,6251.921,,1,False,False,False
+SAR,2,Williams,35,100.595,HARD,1,3,True,,6274.356,1,False,False,False
+SAR,2,Williams,36,80.274,HARD,2,3,True,,,1,True,False,False
+SAR,2,Williams,37,80.402,HARD,3,3,True,,,1,True,False,False
+SAR,2,Williams,38,80.172,HARD,4,3,True,,,1,True,False,False
+SAR,2,Williams,39,80.416,HARD,5,3,True,,,1,True,False,False
+SAR,2,Williams,40,80.448,HARD,6,3,True,,,1,True,False,False
+SAR,2,Williams,41,80.747,HARD,7,3,True,,,1,True,False,False
+SAR,2,Williams,42,82.818,HARD,8,3,True,,,1,True,False,False
+SAR,2,Williams,43,82.152,HARD,9,3,True,,,1,True,False,False
+SAR,2,Williams,44,82.888,HARD,10,3,True,,,1,True,False,False
+SAR,2,Williams,45,80.945,HARD,11,3,True,,,1,True,False,False
+SAR,2,Williams,46,81.041,HARD,12,3,True,,,1,True,True,False
+SAR,2,Williams,47,82.298,HARD,13,3,True,,,1,True,False,False
+SAR,2,Williams,48,81.033,HARD,14,3,True,,,1,True,False,False
+SAR,2,Williams,49,81.073,HARD,15,3,True,,,1,True,False,False
+SAR,2,Williams,50,80.983,HARD,16,3,True,,,1,True,False,False
+SAR,2,Williams,51,81.939,HARD,17,3,True,,,1,True,False,False
+SAR,2,Williams,52,81.025,HARD,18,3,True,,,1,True,False,False
+SAR,2,Williams,53,81.083,HARD,19,3,True,,,1,True,False,False
+SAR,2,Williams,54,81.199,HARD,20,3,True,,,1,True,False,False
+SAR,2,Williams,55,81.966,HARD,21,3,True,,,1,True,False,False
+SAR,2,Williams,56,82.226,HARD,22,3,True,,,1,True,False,False
+SAR,2,Williams,57,82.922,HARD,23,3,True,,,1,True,False,False
+SAR,2,Williams,58,81.489,HARD,24,3,True,,,1,True,False,False
+SAR,2,Williams,59,81.553,HARD,25,3,True,,,1,True,False,False
+SAR,2,Williams,60,84.685,HARD,26,3,True,,,1,True,False,False
+SAR,2,Williams,61,81.305,HARD,27,3,True,,,1,True,False,False
+SAR,2,Williams,62,81.376,HARD,28,3,True,,,1,True,False,False
+SAR,2,Williams,63,81.612,HARD,29,3,True,,,1,True,False,False
+SAR,2,Williams,64,85.203,HARD,30,3,True,,,1,True,False,False
+STR,18,Aston Martin,1,89.606,SOFT,1,1,True,,,1,False,False,False
+STR,18,Aston Martin,2,82.587,SOFT,2,1,True,,,1,True,False,False
+STR,18,Aston Martin,3,82.004,SOFT,3,1,True,,,1,True,False,False
+STR,18,Aston Martin,4,82.128,SOFT,4,1,True,,,1,True,False,False
+STR,18,Aston Martin,5,82.263,SOFT,5,1,True,,,1,True,False,False
+STR,18,Aston Martin,6,82.13,SOFT,6,1,True,,,1,True,False,False
+STR,18,Aston Martin,7,82.416,SOFT,7,1,True,,,1,True,False,False
+STR,18,Aston Martin,8,82.359,SOFT,8,1,True,,,1,True,False,False
+STR,18,Aston Martin,9,81.858,SOFT,9,1,True,,,1,True,False,False
+STR,18,Aston Martin,10,81.75,SOFT,10,1,True,,,1,True,False,False
+STR,18,Aston Martin,11,81.967,SOFT,11,1,True,,,1,True,False,False
+STR,18,Aston Martin,12,82.256,SOFT,12,1,True,,,1,True,False,False
+STR,18,Aston Martin,13,82.185,SOFT,13,1,True,,,1,True,False,False
+STR,18,Aston Martin,14,81.768,SOFT,14,1,True,,,1,True,False,False
+STR,18,Aston Martin,15,81.918,SOFT,15,1,True,,,1,True,False,False
+STR,18,Aston Martin,16,81.955,SOFT,16,1,True,,,1,True,False,False
+STR,18,Aston Martin,17,86.896,SOFT,17,1,True,4822.791,,1,False,False,False
+STR,18,Aston Martin,18,99.122,MEDIUM,2,2,False,,4844.583,1,False,False,False
+STR,18,Aston Martin,19,80.615,MEDIUM,3,2,False,,,1,True,False,False
+STR,18,Aston Martin,20,80.783,MEDIUM,4,2,False,,,1,True,False,False
+STR,18,Aston Martin,21,81.212,MEDIUM,5,2,False,,,1,True,False,False
+STR,18,Aston Martin,22,81.328,MEDIUM,6,2,False,,,1,True,False,False
+STR,18,Aston Martin,23,81.366,MEDIUM,7,2,False,,,1,True,False,False
+STR,18,Aston Martin,24,81.568,MEDIUM,8,2,False,,,1,True,False,False
+STR,18,Aston Martin,25,81.131,MEDIUM,9,2,False,,,1,True,False,False
+STR,18,Aston Martin,26,81.092,MEDIUM,10,2,False,,,1,True,False,False
+STR,18,Aston Martin,27,81.3,MEDIUM,11,2,False,,,1,True,False,False
+STR,18,Aston Martin,28,81.244,MEDIUM,12,2,False,,,1,True,False,False
+STR,18,Aston Martin,29,81.101,MEDIUM,13,2,False,,,1,True,False,False
+STR,18,Aston Martin,30,81.454,MEDIUM,14,2,False,,,1,True,False,False
+STR,18,Aston Martin,31,81.481,MEDIUM,15,2,False,,,1,True,False,False
+STR,18,Aston Martin,32,81.275,MEDIUM,16,2,False,,,1,True,False,False
+STR,18,Aston Martin,33,80.972,MEDIUM,17,2,False,,,1,True,False,False
+STR,18,Aston Martin,34,81.339,MEDIUM,18,2,False,,,1,True,False,False
+STR,18,Aston Martin,35,82.413,MEDIUM,19,2,False,,,1,True,False,False
+STR,18,Aston Martin,36,81.262,MEDIUM,20,2,False,,,1,True,False,False
+STR,18,Aston Martin,37,85.201,MEDIUM,21,2,False,6469.972,,1,False,False,False
+STR,18,Aston Martin,38,100.958,HARD,2,3,False,,6493.366,1,False,False,False
+STR,18,Aston Martin,39,80.421,HARD,3,3,False,,,1,True,False,False
+STR,18,Aston Martin,40,80.289,HARD,4,3,False,,,1,True,False,False
+STR,18,Aston Martin,41,80.921,HARD,5,3,False,,,1,True,False,False
+STR,18,Aston Martin,42,80.926,HARD,6,3,False,,,1,True,False,False
+STR,18,Aston Martin,43,81.539,HARD,7,3,False,,,1,True,False,False
+STR,18,Aston Martin,44,81.548,HARD,8,3,False,,,1,True,False,False
+STR,18,Aston Martin,45,80.288,HARD,9,3,False,,,1,True,False,False
+STR,18,Aston Martin,46,80.301,HARD,10,3,False,,,1,True,False,False
+STR,18,Aston Martin,47,79.704,HARD,11,3,False,,,1,True,False,False
+STR,18,Aston Martin,48,79.749,HARD,12,3,False,,,1,True,False,False
+STR,18,Aston Martin,49,79.341,HARD,13,3,False,,,1,True,False,False
+STR,18,Aston Martin,50,79.318,HARD,14,3,False,,,1,True,False,False
+STR,18,Aston Martin,51,79.739,HARD,15,3,False,,,1,True,False,False
+STR,18,Aston Martin,52,81.436,HARD,16,3,False,,,1,True,False,False
+STR,18,Aston Martin,53,79.832,HARD,17,3,False,,,1,True,False,False
+STR,18,Aston Martin,54,79.488,HARD,18,3,False,,,1,True,False,False
+STR,18,Aston Martin,55,80.854,HARD,19,3,False,,,1,True,False,False
+STR,18,Aston Martin,56,79.643,HARD,20,3,False,,,1,True,False,False
+STR,18,Aston Martin,57,79.541,HARD,21,3,False,,,1,True,False,False
+STR,18,Aston Martin,58,79.595,HARD,22,3,False,,,1,True,False,False
+STR,18,Aston Martin,59,79.773,HARD,23,3,False,,,1,True,False,False
+STR,18,Aston Martin,60,79.627,HARD,24,3,False,,,1,True,False,False
+STR,18,Aston Martin,61,79.747,HARD,25,3,False,,,1,True,False,False
+STR,18,Aston Martin,62,81.533,HARD,26,3,False,,,1,True,False,False
+STR,18,Aston Martin,63,80.02,HARD,27,3,False,,,1,True,False,False
+STR,18,Aston Martin,64,80.139,HARD,28,3,False,,,1,True,False,False
+STR,18,Aston Martin,65,83.904,HARD,29,3,False,,,1,True,False,False
+TSU,22,RB,1,90.324,SOFT,1,1,True,,,1,False,False,False
+TSU,22,RB,2,82.957,SOFT,2,1,True,,,1,True,False,False
+TSU,22,RB,3,82.193,SOFT,3,1,True,,,1,True,False,False
+TSU,22,RB,4,82.407,SOFT,4,1,True,,,1,True,False,False
+TSU,22,RB,5,82.919,SOFT,5,1,True,,,1,True,False,False
+TSU,22,RB,6,83.724,SOFT,6,1,True,,,1,True,False,False
+TSU,22,RB,7,83.735,SOFT,7,1,True,,,1,True,True,False
+TSU,22,RB,8,82.959,SOFT,8,1,True,,,1,True,False,False
+TSU,22,RB,9,86.004,SOFT,9,1,True,4171.918,,1,False,False,False
+TSU,22,RB,10,98.886,MEDIUM,1,2,True,,4193.921,1,False,False,False
+TSU,22,RB,11,81.644,MEDIUM,2,2,True,,,1,True,False,False
+TSU,22,RB,12,82.341,MEDIUM,3,2,True,,,1,True,True,False
+TSU,22,RB,13,81.817,MEDIUM,4,2,True,,,1,True,False,False
+TSU,22,RB,14,81.511,MEDIUM,5,2,True,,,1,True,False,False
+TSU,22,RB,15,81.553,MEDIUM,6,2,True,,,1,True,False,False
+TSU,22,RB,16,82.033,MEDIUM,7,2,True,,,1,True,False,False
+TSU,22,RB,17,81.523,MEDIUM,8,2,True,,,1,True,False,False
+TSU,22,RB,18,82.182,MEDIUM,9,2,True,,,1,True,False,False
+TSU,22,RB,19,81.744,MEDIUM,10,2,True,,,1,True,False,False
+TSU,22,RB,20,82.962,MEDIUM,11,2,True,,,1,True,False,False
+TSU,22,RB,21,81.392,MEDIUM,12,2,True,,,1,True,False,False
+TSU,22,RB,22,83.793,MEDIUM,13,2,True,,,1,True,False,False
+TSU,22,RB,23,81.748,MEDIUM,14,2,True,,,1,True,False,False
+TSU,22,RB,24,81.615,MEDIUM,15,2,True,,,1,True,False,False
+TSU,22,RB,25,81.791,MEDIUM,16,2,True,,,1,True,False,False
+TSU,22,RB,26,82.011,MEDIUM,17,2,True,,,1,True,False,False
+TSU,22,RB,27,85.581,MEDIUM,18,2,True,5668.068,,1,False,False,False
+TSU,22,RB,28,99.737,HARD,1,3,True,,5690.136,1,False,False,False
+TSU,22,RB,29,79.573,HARD,2,3,True,,,1,True,False,False
+TSU,22,RB,30,79.755,HARD,3,3,True,,,1,True,False,False
+TSU,22,RB,31,80.378,HARD,4,3,True,,,1,True,False,False
+TSU,22,RB,32,80.323,HARD,5,3,True,,,1,True,False,False
+TSU,22,RB,33,80.172,HARD,6,3,True,,,1,True,False,False
+TSU,22,RB,34,80.557,HARD,7,3,True,,,1,True,False,False
+TSU,22,RB,35,80.188,HARD,8,3,True,,,1,True,False,False
+TSU,22,RB,36,82.771,HARD,9,3,True,,,1,True,False,False
+TSU,22,RB,37,80.653,HARD,10,3,True,,,1,True,False,False
+TSU,22,RB,38,80.849,HARD,11,3,True,,,1,True,False,False
+TSU,22,RB,39,81.026,HARD,12,3,True,,,1,True,False,False
+TSU,22,RB,40,82.1,HARD,13,3,True,,,1,True,False,False
+TSU,22,RB,41,81.475,HARD,14,3,True,,,1,True,False,False
+TSU,22,RB,42,84.313,HARD,15,3,True,,,1,True,False,False
+TSU,22,RB,43,80.875,HARD,16,3,True,,,1,True,False,False
+TSU,22,RB,44,86.386,HARD,17,3,True,7069.142,,1,False,False,False
+TSU,22,RB,45,101.067,SOFT,1,4,True,,7091.69,1,False,False,False
+TSU,22,RB,46,80.706,SOFT,2,4,True,,,1,True,False,False
+TSU,22,RB,47,80.461,SOFT,3,4,True,,,1,True,False,False
+TSU,22,RB,48,82.703,SOFT,4,4,True,,,1,True,False,False
+TSU,22,RB,49,81.799,SOFT,5,4,True,,,1,True,False,False
+TSU,22,RB,50,79.815,SOFT,6,4,True,,,1,True,False,False
+TSU,22,RB,51,79.678,SOFT,7,4,True,,,1,True,False,False
+TSU,22,RB,52,79.818,SOFT,8,4,True,,,1,True,False,False
+TSU,22,RB,53,80.029,SOFT,9,4,True,,,1,True,False,False
+TSU,22,RB,54,80.437,SOFT,10,4,True,,,1,True,False,False
+TSU,22,RB,55,79.564,SOFT,11,4,True,,,1,True,False,False
+TSU,22,RB,56,79.447,SOFT,12,4,True,,,1,True,False,False
+TSU,22,RB,57,79.464,SOFT,13,4,True,,,1,True,False,False
+TSU,22,RB,58,79.642,SOFT,14,4,True,,,1,True,False,False
+TSU,22,RB,59,80.129,SOFT,15,4,True,,,1,True,False,False
+TSU,22,RB,60,79.796,SOFT,16,4,True,,,1,True,False,False
+TSU,22,RB,61,80.117,SOFT,17,4,True,,,1,True,False,False
+TSU,22,RB,62,84.052,SOFT,18,4,True,,,1,True,False,False
+TSU,22,RB,63,80.309,SOFT,19,4,True,,,1,True,False,False
+TSU,22,RB,64,80.103,SOFT,20,4,True,,,1,True,False,False
+TSU,22,RB,65,80.515,SOFT,21,4,True,,,1,True,False,False
+VER,1,Red Bull Racing,1,83.186,SOFT,4,1,False,,,1,False,False,False
+VER,1,Red Bull Racing,2,79.871,SOFT,5,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,3,79.364,SOFT,6,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,4,80.766,SOFT,7,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,5,80.827,SOFT,8,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,6,80.876,SOFT,9,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,7,80.973,SOFT,10,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,8,80.989,SOFT,11,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,9,81.042,SOFT,12,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,10,81.003,SOFT,13,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,11,80.954,SOFT,14,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,12,81.376,SOFT,15,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,13,80.807,SOFT,16,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,14,80.989,SOFT,17,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,15,81.097,SOFT,18,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,16,81.223,SOFT,19,1,False,,,1,True,False,False
+VER,1,Red Bull Racing,17,84.876,SOFT,20,1,False,4794.894,,1,False,False,False
+VER,1,Red Bull Racing,18,97.657,MEDIUM,1,2,True,,4816.487,1,False,False,False
+VER,1,Red Bull Racing,19,79.725,MEDIUM,2,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,20,79.966,MEDIUM,3,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,21,80.304,MEDIUM,4,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,22,79.742,MEDIUM,5,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,23,79.605,MEDIUM,6,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,24,79.701,MEDIUM,7,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,25,79.363,MEDIUM,8,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,26,79.882,MEDIUM,9,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,27,79.694,MEDIUM,10,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,28,80.101,MEDIUM,11,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,29,79.792,MEDIUM,12,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,30,79.807,MEDIUM,13,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,31,80.011,MEDIUM,14,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,32,79.891,MEDIUM,15,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,33,79.836,MEDIUM,16,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,34,79.958,MEDIUM,17,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,35,80.185,MEDIUM,18,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,36,79.926,MEDIUM,19,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,37,79.803,MEDIUM,20,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,38,79.813,MEDIUM,21,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,39,79.669,MEDIUM,22,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,40,80.31,MEDIUM,23,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,41,79.648,MEDIUM,24,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,42,79.92,MEDIUM,25,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,43,80.301,MEDIUM,26,2,True,,,1,True,False,False
+VER,1,Red Bull Racing,44,83.427,MEDIUM,27,2,True,6972.895,,1,False,False,False
+VER,1,Red Bull Racing,45,97.053,SOFT,1,3,True,,6995.276,1,False,False,False
+VER,1,Red Bull Racing,46,77.886,SOFT,2,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,47,77.998,SOFT,3,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,48,78.416,SOFT,4,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,49,78.254,SOFT,5,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,50,78.074,SOFT,6,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,51,77.958,SOFT,7,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,52,77.931,SOFT,8,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,53,78.14,SOFT,9,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,54,77.776,SOFT,10,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,55,78.021,SOFT,11,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,56,78.354,SOFT,12,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,57,78.127,SOFT,13,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,58,78.187,SOFT,14,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,59,78.114,SOFT,15,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,60,78.165,SOFT,16,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,61,78.36,SOFT,17,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,62,78.301,SOFT,18,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,63,78.543,SOFT,19,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,64,79.072,SOFT,20,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,65,79.467,SOFT,21,3,True,,,1,True,False,False
+VER,1,Red Bull Racing,66,79.774,SOFT,22,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,1,91.052,SOFT,1,1,True,,,1,False,False,False
+ZHO,24,Kick Sauber,2,83.016,SOFT,2,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,3,82.516,SOFT,3,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,4,82.358,SOFT,4,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,5,82.81,SOFT,5,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,6,82.951,SOFT,6,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,7,82.487,SOFT,7,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,8,82.57,SOFT,8,1,True,,,1,True,False,False
+ZHO,24,Kick Sauber,9,85.889,SOFT,9,1,True,4170.287,,1,False,False,False
+ZHO,24,Kick Sauber,10,98.315,MEDIUM,1,2,True,,4192.752,1,False,False,False
+ZHO,24,Kick Sauber,11,80.219,MEDIUM,2,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,12,80.151,MEDIUM,3,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,13,80.739,MEDIUM,4,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,14,81.869,MEDIUM,5,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,15,81.376,MEDIUM,6,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,16,81.382,MEDIUM,7,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,17,81.607,MEDIUM,8,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,18,81.546,MEDIUM,9,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,19,81.379,MEDIUM,10,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,20,81.512,MEDIUM,11,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,21,81.79,MEDIUM,12,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,22,81.671,MEDIUM,13,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,23,81.796,MEDIUM,14,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,24,81.561,MEDIUM,15,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,25,80.469,MEDIUM,16,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,26,81.268,MEDIUM,17,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,27,81.179,MEDIUM,18,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,28,81.254,MEDIUM,19,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,29,81.057,MEDIUM,20,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,30,81.471,MEDIUM,21,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,31,81.426,MEDIUM,22,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,32,81.387,MEDIUM,23,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,33,80.995,MEDIUM,24,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,34,81.273,MEDIUM,25,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,35,81.418,MEDIUM,26,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,36,82.152,MEDIUM,27,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,37,81.523,MEDIUM,28,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,38,81.23,MEDIUM,29,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,39,81.386,MEDIUM,30,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,40,82.219,MEDIUM,31,2,True,,,1,True,False,False
+ZHO,24,Kick Sauber,41,85.635,MEDIUM,32,2,True,6794.586,,1,False,False,False
+ZHO,24,Kick Sauber,42,101.908,HARD,1,3,True,,6818.831,1,False,False,False
+ZHO,24,Kick Sauber,43,78.979,HARD,2,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,44,79.246,HARD,3,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,45,79.373,HARD,4,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,46,79.226,HARD,5,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,47,79.198,HARD,6,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,48,79.138,HARD,7,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,49,78.918,HARD,8,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,50,78.771,HARD,9,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,51,79.426,HARD,10,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,52,79.908,HARD,11,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,53,80.885,HARD,12,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,54,80.055,HARD,13,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,55,81.227,HARD,14,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,56,79.544,HARD,15,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,57,80.813,HARD,16,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,58,79.368,HARD,17,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,59,79.651,HARD,18,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,60,79.743,HARD,19,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,61,79.809,HARD,20,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,62,79.831,HARD,21,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,63,79.787,HARD,22,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,64,80.01,HARD,23,3,True,,,1,True,False,False
+ZHO,24,Kick Sauber,65,80.985,HARD,24,3,True,,,1,True,False,False

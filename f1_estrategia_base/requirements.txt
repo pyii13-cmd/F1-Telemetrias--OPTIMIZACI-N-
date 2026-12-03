@@ -1,0 +1,3 @@
+# Biblioteca per dibuixar i guardar els gràfics.
+matplotlib
+numpy

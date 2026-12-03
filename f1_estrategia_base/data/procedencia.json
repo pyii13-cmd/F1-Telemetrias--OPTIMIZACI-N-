@@ -1,0 +1,39 @@
+{
+  "event": "Spanish Grand Prix",
+  "year": 2024,
+  "session": "Race",
+  "selection": "Provisional: pendent de revisar cobertura i qualitat per al model.",
+  "retrieved_at_utc": "2026-11-28T18:19:44.251917+00:00",
+  "source_type": "Public third-party archive of FastF1-derived lap data; not a direct FastF1 download in this task.",
+  "repository_url": "https://github.com/TracingInsights-Archive/2024",
+  "download_url": "https://raw.githubusercontent.com/TracingInsights-Archive/2024/main/Spanish%20Grand%20Prix/Race/session_laptimes.json",
+  "license_url": "https://raw.githubusercontent.com/TracingInsights-Archive/2024/main/LICENSE",
+  "original_sha256": "02df5d336a49a21f77753c5d420bd963b1962658e5df13623a98109fe45e8e0e",
+  "direct_fastf1_attempt": "FastF1 3.9.2: timing source returned access errors; no lap data obtained through that route.",
+  "transformations": [
+    "Selected 15 fields and renamed to readable column names.",
+    "Source times already in seconds, preserved without rounding.",
+    "Converted JSON null and literal None strings to empty CSV cells.",
+    "Preserved all original rows and source order; no quality filters or imputation."
+  ],
+  "checks": {
+    "rows": 1310,
+    "drivers": 20,
+    "teams": 10,
+    "unique_driver_lap": 1310,
+    "compounds": {
+      "MEDIUM": 439,
+      "SOFT": 511,
+      "HARD": 360
+    }
+  },
+  "fuel": "No measured fuel-load data included; no fuel values generated.",
+  "pending": [
+    "Quality audit and filters",
+    "Review compound coverage per driver/team",
+    "Mathematical formulation",
+    "Fuel assumptions",
+    "Model fitting",
+    "Strategy optimisation"
+  ]
+}
