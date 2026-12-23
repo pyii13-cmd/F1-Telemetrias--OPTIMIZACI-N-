@@ -1,2 +1,2 @@
-# F1-Telemetrias--OPTIMIZACI-N-
-Mejora de la estrategia de carrera del Equipo Alpine del Gp de Barcelona de 2024
+# F1-Telemetry and Optimization-(End-to-End Project)
+Improvement of the Alpine team's race strategy for the 2024 Barcelona GP
